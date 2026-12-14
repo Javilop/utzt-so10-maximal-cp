@@ -4,6 +4,8 @@
 
 This repository tests the fixed-scale, normal-ordering fit of [Chen, Jiang and Zhou](https://doi.org/10.1103/3j92-vkm7) using their charged spectra and nine measurements. Appendix B separately tests what inverted ordering would require. The main certificates run offline. The separate comparison with [NuFIT 6.1](https://www.nu-fit.org/node/309) uses two public, externally supplied profile tables. The separate comparison with the authors' public implementation requires [their archive](https://github.com/YeLingZhou/UTZT_SO10/tree/5895de5e1a34de49df43df7e4ccbb7198ef87c29).
 
+**Lean 4 supplement.** [The formal proof](lean/UTZT/MaximalCP.lean) establishes an exact 90° crossing and χ²_narrow < 0.75863 at the same solution for A, starting from the explicit scalar equations in Section 3. [Reproduce the proof and see its scope](lean/README.md). The [v10e manuscript and original calculations](https://github.com/Javilop/utzt-so10-maximal-cp/tree/v10e) are unchanged.
+
 ## From the paper to the calculations
 
 The links in the last column lead to commands run from the project root. Start with the [minimal checks](#minimal-checks). The JSON files preserve the unrounded inputs or interval endpoints. All phases in the summary tables are in degrees.
