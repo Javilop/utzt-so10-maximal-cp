@@ -1,0 +1,15 @@
+# Working copies must stay outside the release.
+work/
+external/
+upstream/
+*.zip
+so10_scan.py
+optimized_good_*.dat
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+*.aux
+*.out
+*.log
+*.synctex.gz

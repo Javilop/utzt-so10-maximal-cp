@@ -1,0 +1,106 @@
+{
+ "programa": "control_condicional_mpmath.py",
+ "dps": 120,
+ "terminado": true,
+ "condicional": [
+  {
+   "id": "1-28-14",
+   "pasa": true,
+   "ancho_max_caja": "2.0e-30",
+   "residuos_relativos": {
+    "q12": "2.74e-81",
+    "q13": "1.78e-79",
+    "q23": "9.2e-84",
+    "dq": "1.32e-78",
+    "s12": "8.01e-79",
+    "s13": "8.47e-79",
+    "d21": "9.64e-79",
+    "d31": "6.94e-79"
+   },
+   "recalculado": {
+    "s23": "0.47149678667880506386",
+    "chi_sided": "0.0077521465807899425761",
+    "delta_deg": "141.97516538795765921",
+    "mbb_meV": "1.1936854127755149946",
+    "m1_meV": "1.5788981742812204552",
+    "J": "0.020727274430954054799",
+    "r1": "0.017213014384631490367",
+    "r2": "-0.89747089697441638599",
+    "r3": "-0.47224062210258481237"
+   },
+   "contenido_en_intervalos": {
+    "s23": true,
+    "chi_sided": true,
+    "delta_deg": true,
+    "mbb_meV": true,
+    "m1_meV": true,
+    "J": true,
+    "r1": true,
+    "r2": true,
+    "r3": true
+   },
+   "raiz": {
+    "zeta_e": 1,
+    "b": "-1.108069223289874800813887",
+    "ce": "11.62730347952112260182094",
+    "b_y_ce_en_la_caja": true,
+    "ramas_admisibles": 8,
+    "es_la_de_menor_chi_programa": true
+   },
+   "chi": {
+    "lateral": "0.00775214658078994",
+    "estrecho": "0.0114304610298382",
+    "codigo": "0.00914491914429634"
+   },
+   "caja_codigo_cerrada": true,
+   "code_interior_de_Astra": true,
+   "phi_d": "0.0745978507077726",
+   "controles": {
+    "reconstruye_Yd": "0.0",
+    "reconstruye_Yu_con_r3": "2.08e-123",
+    "autovalores_con_signo_Ye": "9.56e-121",
+    "masas_quarks": "4.21e-115",
+    "circulo_lep": "-1.37e-118",
+    "circulo_quark": "-1.69e-112",
+    "unitariedad": "2.01e-117"
+   }
+  }
+ ],
+ "mixto_resiembra": {
+  "pasa": true,
+  "t": "27.395844312188139209",
+  "caja_codigo_cerrada": true,
+  "recalculado": {
+   "chi_codigo": "4.68083376852018e-5",
+   "chi_lateral": "0.000418889291057644",
+   "chi_estrecho": "0.000418924012680489",
+   "delta": "141.299392159998",
+   "mbb_meV": "1.19410754816283",
+   "m1_meV": "1.61130861671755",
+   "ce": "11.6187410519495"
+  },
+  "desviaciones": {
+   "chi_codigo": "1.07e-11",
+   "chi_lateral": "8.24e-11",
+   "mbb": "1.89e-16",
+   "b": "5.82e-16",
+   "ce": "2.71e-15",
+   "delta_abs": "1.35e-11",
+   "vuelta_phi_d": "0.0"
+  },
+  "controles": {
+   "reconstruye_Yd": "0.0",
+   "reconstruye_Yu_con_r3": "1.83e-125",
+   "autovalores_con_signo_Ye": "8.28e-121",
+   "masas_quarks": "1.96e-115",
+   "circulo_lep": "3.65e-118",
+   "circulo_quark": "3.39e-112",
+   "unitariedad": "4.15e-117"
+  }
+ },
+ "errores_de_Astra": [
+  "1-14-4"
+ ],
+ "todos_pasan": true,
+ "segundos": 0.66
+}

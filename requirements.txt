@@ -1,0 +1,6 @@
+# The two numerical environments are described in README.md.
+# Use CPython 3.14 for the numerical scan and figures.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+mpmath==1.3.0

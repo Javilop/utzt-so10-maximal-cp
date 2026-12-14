@@ -1,0 +1,173 @@
+{
+ "programa": "control_par_mpmath.py",
+ "dps": 120,
+ "terminado": true,
+ "casos": [
+  {
+   "id": "1-28-14",
+   "pasa": true,
+   "ancho_max_caja": "2.0e-30",
+   "residuos_relativos": {
+    "q12": "6.5e-82",
+    "q13": "4.22e-80",
+    "q23": "2.22e-84",
+    "s12": "7.88e-79",
+    "s13": "1.29e-78",
+    "d21": "1.14e-78",
+    "d31": "1.05e-78"
+   },
+   "recalculado": {
+    "s23": "0.46080950276919414852",
+    "chi_sided": "1.9921032808434100302",
+    "delta_deg": "136.10618683775212695",
+    "mbb_meV": "1.1894296022984660542",
+    "m1_meV": "1.7812917530999972958",
+    "J": "0.023106087562868264154",
+    "r1": "0.017215942538114915666",
+    "r2": "-0.89898723248640692884",
+    "r3": "-0.47483061522128149949"
+   },
+   "contenido_en_intervalos": {
+    "s23": true,
+    "chi_sided": true,
+    "delta_deg": true,
+    "mbb_meV": true,
+    "m1_meV": true,
+    "J": true,
+    "r1": true,
+    "r2": true,
+    "r3": true
+   },
+   "raiz": {
+    "zeta_e": 1,
+    "b": "-1.106385936446064154318329",
+    "ce": "11.71810148801054849561301",
+    "b_y_ce_en_la_caja": true,
+    "ramas_admisibles": 8,
+    "es_la_de_menor_chi_programa": true
+   },
+   "chi": {
+    "lateral": "1.99210328084341",
+    "estrecho": "1.99210328084341",
+    "codigo": "1.89503140744011"
+   },
+   "caja_codigo_cerrada": true,
+   "code_interior_de_Astra": true,
+   "phi_d": "0.0742150119644672",
+   "controles": {
+    "reconstruye_Yd": "3.97e-122",
+    "reconstruye_Yu_con_r3": "4.17e-123",
+    "autovalores_con_signo_Ye": "1.5e-120",
+    "masas_quarks": "8.34e-115",
+    "circulo_lep": "-1.91e-118",
+    "circulo_quark": "-1.33e-112",
+    "unitariedad": "7.43e-117"
+   }
+  },
+  {
+   "id": "1-14-4",
+   "pasa": true,
+   "ancho_max_caja": "2.0e-30",
+   "residuos_relativos": {
+    "q12": "4.99e-81",
+    "q13": "3.24e-79",
+    "q23": "3.9e-83",
+    "s12": "5.1e-80",
+    "s13": "1.26e-79",
+    "d21": "9.34e-80",
+    "d31": "1.58e-80"
+   },
+   "recalculado": {
+    "s23": "0.46080950276919414852",
+    "chi_sided": "1.9921032808434100302",
+    "delta_deg": "75.400643661662746725",
+    "mbb_meV": "0.84491060919996558082",
+    "m1_meV": "1.3169399289807132141",
+    "J": "0.032250488454262041749",
+    "r1": "0.017100044777058975526",
+    "r2": "-0.83896992402082083835",
+    "r3": "-0.55073735451031914473"
+   },
+   "contenido_en_intervalos": {
+    "s23": true,
+    "chi_sided": true,
+    "delta_deg": true,
+    "mbb_meV": true,
+    "m1_meV": true,
+    "J": true,
+    "r1": true,
+    "r2": true,
+    "r3": true
+   },
+   "raiz": {
+    "zeta_e": 1,
+    "b": "-1.175130733652342187306872",
+    "ce": "12.12632933563810434619227",
+    "b_y_ce_en_la_caja": true,
+    "ramas_admisibles": 8,
+    "es_la_de_menor_chi_programa": true
+   },
+   "chi": {
+    "lateral": "1.99210328084341",
+    "estrecho": "1.99210328084341",
+    "codigo": "1.89503140744011"
+   },
+   "caja_codigo_cerrada": true,
+   "code_interior_de_Astra": true,
+   "phi_d": "3.07798816553159",
+   "controles": {
+    "reconstruye_Yd": "1.09e-121",
+    "reconstruye_Yu_con_r3": "3.02e-123",
+    "autovalores_con_signo_Ye": "3.31e-121",
+    "masas_quarks": "7.7e-115",
+    "circulo_lep": "8.9e-118",
+    "circulo_quark": "3.88e-113",
+    "unitariedad": "1.79e-117"
+   }
+  }
+ ],
+ "comprobaciones_extra": [
+  {
+   "delta_q": true,
+   "chi_estrecho": true,
+   "chi_codigo": true,
+   "tres_chi_menor_4": true
+  },
+  {
+   "delta_q": true,
+   "chi_estrecho": true,
+   "chi_codigo": true,
+   "tres_chi_menor_4": true
+  }
+ ],
+ "nueve_observables": {
+  "q12": "13.029102975",
+  "q13": "0.240649191",
+  "q23": "2.764324364",
+  "dq": "69.149153596528846537",
+  "s12": "0.2966468434",
+  "s13": "0.02241801366",
+  "s23": "0.46080950276919414852",
+  "d21": "0.0000740446169",
+  "d31": "0.002505726662"
+ },
+ "diferencias_relativas_entre_ramas": {
+  "q12": "4.34e-81",
+  "q13": "2.82e-79",
+  "q23": "4.12e-83",
+  "dq": "2.11e-78",
+  "s12": "7.37e-79",
+  "s13": "1.41e-78",
+  "s23": "8.22e-79",
+  "d21": "1.04e-78",
+  "d31": "1.07e-78"
+ },
+ "separacion": {
+  "delta_grados": "60.7055431761",
+  "mbb_meV": "0.344518993099",
+  "signos_phi1": -1
+ },
+ "pareja_pasa": true,
+ "todos_pasan": true,
+ "segundos": 1.37
+}

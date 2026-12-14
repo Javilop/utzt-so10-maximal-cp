@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript by Javi Lopez (2026) and identify the revision of the calculations you used."
+title: "Eight fit parameters and maximal leptonic CP phases in the SO(10) universal two-zero texture"
+authors:
+  - family-names: Lopez
+    given-names: Javi
+type: software
+version: "10e"
+repository-code: "https://github.com/Javilop/utzt-so10-maximal-cp"
+license: [MIT, CC-BY-4.0]
+keywords:
+  - neutrino mixing
+  - SO(10)
+  - interval arithmetic
+  - CP violation
+  - reproducibility
+abstract: >-
+  Calculations for a fixed-scale test of the universal two-zero texture.
+  The material contains phase and rank certificates, numerical checks of
+  reported solutions and a record of the targeted fits.

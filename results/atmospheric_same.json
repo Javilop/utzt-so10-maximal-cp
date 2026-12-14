@@ -1,0 +1,106 @@
+{
+ "control": true,
+ "certificate": "d9f9ffb836498045bef5881aa468680b52d7ad65332871f57ebca86f0eb4b9fe",
+ "tables": {
+  "off": {
+   "1-44-3": {
+    "phase": {
+     "nodes": 2,
+     "micro_vertex": [
+      0,
+      8272
+     ],
+     "micro_interpolated": [
+      1538,
+      1539
+     ]
+    },
+    "joint": {
+     "nodes": 8,
+     "micro_vertex": [
+      945004,
+      1688277
+     ],
+     "micro_interpolated": [
+      1440486,
+      1440487
+     ]
+    }
+   },
+   "1-52-0": {
+    "phase": {
+     "nodes": 2,
+     "micro_vertex": [
+      2557540,
+      2920585
+     ],
+     "micro_interpolated": [
+      2888851,
+      2888853
+     ]
+    },
+    "joint": {
+     "nodes": 8,
+     "micro_vertex": [
+      4544467,
+      5780857
+     ],
+     "micro_interpolated": [
+      5564367,
+      5564370
+     ]
+    }
+   }
+  },
+  "yes": {
+   "1-44-3": {
+    "phase": {
+     "nodes": 2,
+     "micro_vertex": [
+      0,
+      105555
+     ],
+     "micro_interpolated": [
+      85923,
+      85925
+     ]
+    },
+    "joint": {
+     "nodes": 8,
+     "micro_vertex": [
+      804019,
+      1494932
+     ],
+     "micro_interpolated": [
+      1230532,
+      1230533
+     ]
+    }
+   },
+   "1-52-0": {
+    "phase": {
+     "nodes": 2,
+     "micro_vertex": [
+      1748242,
+      2044884
+     ],
+     "micro_interpolated": [
+      2018954,
+      2018956
+     ]
+    },
+    "joint": {
+     "nodes": 8,
+     "micro_vertex": [
+      3602072,
+      5091698
+     ],
+     "micro_interpolated": [
+      4688668,
+      4688671
+     ]
+    }
+   }
+  }
+ }
+}

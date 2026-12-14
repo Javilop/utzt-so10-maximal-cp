@@ -1,0 +1,8 @@
+{
+  "control": true,
+  "quark_mix_upper": "1753987257/31250000000",
+  "h_upper": "8032/78203",
+  "m2_program_lower_eV": "2943/20000",
+  "sum_program_lower_eV": "0.430",
+  "mL_minus_2p25_mR_upper_if_sum_below_0p133_eV": "3.12"
+}

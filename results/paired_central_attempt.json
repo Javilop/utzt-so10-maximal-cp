@@ -1,0 +1,28 @@
+{
+ "data": "88c387b832b74fd1ff74c8bc16431821b302500226efe8d8ec71499ed975b111",
+ "base": "bbbec2031ed1260cc75fd62c896b4a9de4425538022a9e0bcf9574de46b26eb0",
+ "rank": "d509cfc0a5879efebabcf6eb0bf7bb039601309f68f6bbf28e35e525bbbd28ab",
+ "results": [],
+ "errors": {
+  "pair": "Traceback (most recent call last):\n  File \"src/paired_fit.py\", line 295, in main\n    out.update(run_pair(x+[r(0)],goal,out['path']))\n               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/paired_fit.py\", line 260, in run_pair\n    y = newton(y,gk,12)\n  File \"src/paired_fit.py\", line 163, in newton\n    check(max(map(mag,dx))<500*S)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/certificate.py\", line 19, in check\n    raise ArithmeticError('uncertified condition')\nArithmeticError: uncertified condition\n"
+ },
+ "path": [
+  [
+   1,
+   1,
+   "Traceback (most recent call last):\n  File \"src/paired_fit.py\", line 260, in run_pair\n    y = newton(y,gk,12)\n  File \"src/paired_fit.py\", line 163, in newton\n    check(max(map(mag,dx))<500*S)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/certificate.py\", line 19, in check\n    raise ArithmeticError('uncertified condition')\nArithmeticError: uncertified condition\n"
+  ],
+  [
+   6,
+   1,
+   8.85
+  ],
+  [
+   6,
+   2,
+   "Traceback (most recent call last):\n  File \"src/paired_fit.py\", line 260, in run_pair\n    y = newton(y,gk,12)\n  File \"src/paired_fit.py\", line 163, in newton\n    check(max(map(mag,dx))<500*S)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/certificate.py\", line 19, in check\n    raise ArithmeticError('uncertified condition')\nArithmeticError: uncertified condition\n"
+  ]
+ ],
+ "seconds": 11.090720333042555,
+ "control": false
+}

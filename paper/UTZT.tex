@@ -1,0 +1,1487 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Eight fit parameters and maximal leptonic CP phases in the SO(10) universal two-zero texture},pdfauthor={Javi Lopez}}
+\usepackage[margin=2.5cm]{geometry}
+\newcommand{\so}{\mathrm{SO}(10)}
+\newcommand{\wR}{\omega_R}
+\newcommand{\wBL}{\omega_{BL}}
+\newcommand{\GeV}{\,\mathrm{GeV}}
+\newcommand{\yr}{\,\mathrm{yr}}
+\newcommand{\rep}[1]{\mathbf{#1}}
+\newcommand{\dd}{\delta_\ell}
+\newcommand{\ee}{\,\mathrm{eV}}
+\newcommand{\tr}{\operatorname{tr}}
+\title{Eight fit parameters and maximal leptonic CP phases\\ in the $\so$ universal two-zero texture}
+\author{Javi Lopez\thanks{This research was carried out by Javi Lopez with the assistance of large language models such as
+Claude and ChatGPT.}}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the $\so$ universal two-zero texture of Chen, Jiang and Zhou,
+we certify two solutions with identical values of all nine fitted
+observables in normal ordering. They give leptonic Dirac phases
+of $136.106^\circ$ and $75.401^\circ$ and effective Majorana masses
+of $1.189$ and $0.845$ meV. Both have $\chi^2<2$ and the same
+charged spectra and signs. They extend distinct representatives
+of the same CKM matrix. Their eight-dimensional images intersect
+transversely in dimension seven. A second pair within one quark
+class gives $205.930^\circ$ and $254.563^\circ$ at $4<\chi^2<10$.
+
+The released code varies a phase beyond the seven listed fit parameters.
+We prove local rank eight at both maximal phases. With the original
+charged inputs and the smaller asymmetric errors we find
+$\chi^2<0.76$ at $90^\circ$ inside the code bounds and
+$\chi^2<0.125$ in the wider ranges. The reported bands below four
+therefore miss solutions. At $270^\circ$ we obtain $\chi^2<4.22$.
+The nine-term fit omits the leptonic phase. The NuFIT 6.1 joint
+atmospheric profiles disfavor the first pair and favor the lower
+phase in the second. A separate $90^\circ$ crossing with updated
+charged inputs gives a diagnostic score of 4.86.
+
+We also test inverted ordering. Over a box covering the individual
+$3\sigma$ angular and splitting ranges in both NuFIT 6.1 fits, the common lepton zeros
+require $\sum m_i>0.109\ee$. Adding the original quark constraints
+and the program ranges for the two seesaw coefficients gives
+$\sum m_i>0.430\ee$. The wider published ranges remain open.
+\end{abstract}
+
+\section{Introduction}
+Universal two-zero textures have been studied in the lepton
+sector, for example in the generalized inverse seesaw of
+Ref.~\cite{zhou}. The two independent zeros at entries 11 and 13 of the fermion
+matrices in Ref.~\cite{cjj} constrain the lepton sector through the
+quark sector. The Yukawa couplings involve a $\rep{10}$, a $\rep{120}$
+and a $\overline{\rep{126}}$ of $\so$. With charged masses fixed,
+Eq.~(18) and Table~I of Ref.~\cite{cjj} list seven continuous
+parameters for nine measurements. The public code~\cite{code} varies
+one more phase, $\phi_d$. One must check whether it survives the
+charged-lepton constraints and changes observable quantities.
+
+A separate question concerns the reach of the scan. For $\chi^2<4$,
+Ref.~\cite{cjj} reports $\dd$ in $(54^\circ,80^\circ)$ and
+$(142^\circ,218^\circ)$. For the looser cut of 10 the authors also
+discuss solutions close to maximal CP violation and a marginal
+$\eta_d=-1$ branch. We ask whether $\cos\dd$ can vanish exactly
+and how far the tighter cut allows predictions beyond the sampled
+bands. For fixed mixing angles, the two signs of maximal $|J|$
+correspond to $\dd=90^\circ$ and $270^\circ$. Maximal phases
+have long been studied in other settings. For example, Yang~\cite{yang}
+discusses the maximal prediction of $\mu$--$\tau$ reflection and its
+modification by the charged sector. Verma~\cite{verma} studies the
+implications of a phase near $270^\circ$ for lepton textures.
+
+We test local rank and compare certified solutions with the
+sample. We then ask whether exact knowledge of the nine data would
+fix the phase. Section~\ref{sec:pair} gives counterexamples both
+across quark classes and within a single class.
+Appendix~\ref{app:quark} counts the quark representatives at fixed
+CKM data and tests the global quark bounds of the program.
+Appendix~\ref{app:leptons} uses them to ask where inverted ordering
+could fit in the two parameter domains.
+
+\section{A continuous choice at fixed quark mixing}
+We use the real coefficients and Yukawa relations of Ref.~\cite{cjj},
+Eqs.~(5)--(8). The matrices $H,F$ are real symmetric and $G$ is real
+antisymmetric. The independent texture zeros are at $(1,1)$ and $(1,3)$.
+\begin{align}
+Y_u&=H+r_2F+i r_3 G,&Y_d&=r_1(H+F+iG),\nonumber\\
+Y_e&=r_1(H-3F+i c_eG),&Y_\nu&=H-3r_2F+i c_\nu G. \label{rel}
+\end{align}
+For positive Yukawas $y_1,y_2,y_3$ take signed eigenvalues
+$\lambda=(-\eta y_1,\eta y_2,y_3)$, up to an overall sign.
+The real representative has diagonal $(0,\sum\lambda_i-A,A)$ and
+positive off-diagonal entries $C$ and $B$ in positions 12 and 23 with
+\begin{equation}
+ C^2=y_1y_2y_3/A,\qquad
+ B^2=(A+\eta y_1)(A-\eta y_2)(y_3-A)/A .
+\end{equation}
+We first choose positive overall signs for both quark matrices. For either off-diagonal position
+let $u,d$ denote the corresponding real entries of the quark matrices.
+Set $\Delta=\phi_1$ for 12 and $\Delta=\phi_2-\phi_1$ for 23. With
+$t=r_3/r_1$, define, away from a zero denominator,
+\begin{equation}
+ z=\frac{u-td e^{i\Delta}}{|u-td e^{i\Delta}|},\qquad
+ (Y_u)_{ij}=uz,\qquad (Y_d)_{ij}=dz e^{-i\Delta}. \label{phase}
+\end{equation}
+Hermitian completion gives $\operatorname{Im}Y_u=t\operatorname{Im}Y_d$,
+since $(u-td e^{-i\Delta})z$ is real. Varying $t$ changes the two phases
+on each link equally. A common diagonal conjugation implements these
+changes on the quark matrices, preserving their spectra and CKM data.
+The real parts entering the lepton reconstruction still depend on $t$.
+
+\paragraph{Charged-lepton constraint.} Write $U=\operatorname{Re}Y_u$, $D=\operatorname{Re}Y_d$,
+$W=\operatorname{Im}Y_d$, and $Y_e=V+i c_e W$. For signed
+charged-lepton eigenvalues $\ell_i$, the first two spectral invariants
+and the determinant give
+\begin{align}
+ a(b)&=\frac{\sum_i\ell_i-b\tr D}{\tr U},\qquad V=a(b)U+bD,\nonumber\\
+ c_e^2&=\frac{\sum_i\ell_i^2-\|V\|_F^2}{\|W\|_F^2},\qquad
+ V_{33}(V_{12}^2+c_e^2 W_{12}^2)+\ell_1\ell_2\ell_3=0. \label{cubic}
+\end{align}
+The last equation has degree at most three in $b$. For an admissible
+root, a sign of $c_e$, and nonzero denominators, reconstruct
+\begin{equation}
+ r_1=\frac{-a}{b-1},\quad r_2=1+\frac{4}{b-1},\quad
+ F=\frac{U-D/r_1}{r_2-1},\quad H=U-r_2 F,\quad G=W/r_1 .
+\end{equation}
+
+\paragraph{Choice of coordinate.}
+The public convention gives $\phi_d=\phi_1-\arg z_{12}$ modulo $\pi$
+for Eq.~\eqref{phase}, with
+$\partial_t\phi_d=u d\sin\phi_1/|u-td e^{i\phi_1}|^2\ne0$
+at both examples below. A common sign on the two quark entries of
+one link can be absorbed by a real diagonal conjugation. This works
+independently on the two links because the 13 entry vanishes. Also,
+$Y_d,Y_e,r_1,t\mapsto -Y_d,-Y_e,-r_1,-t$ leaves
+$H,F,G,r_2,r_3,Y_\nu$ unchanged. Section~III of Ref.~\cite{cjj} already relates the two signs of
+$r_1$ to the choices of $\zeta_d$ for $\eta_d=+1$. The transformation
+above establishes identical observables for the paired solutions.
+We use $\zeta_d=+1$
+for the analytic examples and the public $\xi_d=-1$ for code checks.
+
+\paragraph{Relation to earlier work.}
+Fukuyama, Matsuda and Nishiura~\cite{fmn} already isolated a residual
+charged-sector parameter. Their phase equations and those of
+Dev et al.~\cite{dev} use a ratio of antisymmetric coefficients like
+$t$. Moorhouse~\cite{moor} reduced charged-mass constraints to a cubic
+in a Hermitian construction. Fang and Zhou~\cite{fz} impose the
+imaginary-part condition and give a four-plus-three count before
+Eq.~(42), but refer to eight parameters after Eq.~(44) in the journal
+version. We use these methods to test the rank of the specific
+nine-observable fit in Ref.~\cite{cjj}.
+
+\section{Two reproducible phase crossings}
+All input decimals in Table~\ref{tab:inputs} are exact specifications of numerical
+examples. We keep the charged Yukawas of Eq.~(19) of Ref.~\cite{cjj}
+at $2\times10^{16}$ GeV. In each column $\eta_d=+1$, $\eta_e=-1$,
+$\zeta_d=\zeta_e=+1$. The last row locates the root of Eq.~\eqref{cubic}
+and is given only for identification.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Input & A & B\\
+\midrule
+$A_u/y_t$ & 0.8428968086167279 & 0.8496740807409474\\
+$A_d/y_b$ & 0.830025548957919 & 0.8489974812103809\\
+$\phi_1$ (rad) & 1.5430270561197417 & 4.688547818261664\\
+$\phi_2$ (rad) & 1.4253981935021094 & 4.55400029621583\\
+$c_\nu$ & 0.08441187545118534 & 0.10698093408617894\\
+$m_R$ (eV) & 0.5711755515191169 & 0.5258899175853214\\
+$m_L^{(0)}$ (eV) & 14.327052805697651 & 14.015339147160915\\
+$t$ & 53.68819832354155 & 137.01433147603055\\
+$\eta_u,\ \operatorname{sgn}c_e$ & $+1,-1$ & $-1,+1$\\
+$b$ (approx.) & $-1.388045652612$ & $-1.394778519562$\\
+\bottomrule
+\end{tabular}
+\caption{Input values for normal ordering. The last row identifies the charged-lepton solution.}
+\label{tab:inputs}
+\end{table}
+
+\paragraph{An invariant test.} Define $M=m_L F-m_R Y_\nu F^{-1}Y_\nu^T$ and let $E$ diagonalize
+$Y_e$ with columns ordered by charged mass. In the convention
+$M=U_\nu\operatorname{diag}(m_i)U_\nu^T$, the spectral projectors
+$P_i$ of $E^\dagger MM^\dagger E$ give
+$|U_{\alpha i}|^2=(P_i)_{\alpha\alpha}$ for the PMNS matrix $U$.
+With $p=s_{13}^2$, $q=s_{12}^2$, $r=s_{23}^2$ and
+$K=2\sqrt{p q(1-q)r(1-r)}$,
+\begin{align}
+ X&=|U_{\mu1}|^2-q(1-r)-(1-q)rp=K\cos\dd,\nonumber\\
+ J&=\operatorname{Im}\{(P_1)_{e\mu}(P_2)_{\mu e}\}
+   =\tfrac12(1-p)K\sin\dd. \label{invs}
+\end{align}
+Three sign changes of the characteristic polynomial in disjoint
+positive intervals isolate the ordered squared masses. The projectors
+$P_i=\prod_{j\ne i}(E^\dagger MM^\dagger E-m_j^2 I)/(m_i^2-m_j^2)$
+are continuous while these gaps remain open.
+
+\paragraph{Existence.}
+Fix all entries in Table~\ref{tab:inputs} except $m_L$. We solve
+Eq.~\eqref{cubic} on $[-1.388050,-1.388040]$ for A and
+$[-1.394785,-1.394775]$ for B. On each interval the endpoint signs
+differ, the derivative excludes zero and the isolated root gives
+$c_e^2>0$. For $m_L$ use the closed intervals of width $10^{-24}\ee$
+with respective lower endpoints
+\begin{align*}
+ L_A&=14.327052777456867342103144\ee,\\
+ L_B&=14.015339104954135937901949\ee .
+\end{align*}
+The squared masses stay in $[8,13]\,10^{-6}$, $[8,9]\,10^{-5}$
+and $[2.4,2.6]\,10^{-3}$, respectively, in $\mathrm{eV}^2$.
+All three mixing probabilities stay strictly between zero and one.
+The sign changes in Table~\ref{tab:cross} therefore prove existence
+by continuity. The sign of $J$ selects the phase.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}crcccr@{}}
+\toprule
+Case & $m_L$ (eV) & signs of $X$ & sign of $J$ & $\dd$ at a zero & $\chi^2_{\rm narrow}$\\
+\midrule
+A & 14.32705277745687 & $-,+$ & $+$ & $90^\circ$ & $<0.75863$\\
+B & 14.01533910495414 & $+,-$ & $-$ & $270^\circ$ & $<4.21221$\\
+\bottomrule
+\end{tabular}
+\caption{Phase crossings. The signs of $X$ refer to the lower and upper endpoints in $m_L$, respectively.}
+\label{tab:cross}
+\end{table}
+
+The calculation uses outward interval arithmetic with integer
+endpoints in units of $10^{-90}$. To enclose $e^{ix}$, we expand at
+$x/4$ through order 80, allow $10^{-80}$ in each component and
+square twice. Here $|x/4|\le2$ and $2^{81}/81!<10^{-80}$.
+At the two endpoints the values of $10^{25}X$ round to
+$(-1.09,2.78)$ for A and $(0.53,-2.24)$ for B.
+The bounds on the scores hold over the full brackets.
+Independent projector calculations at 120 and 160 digits confirm
+the signs of $X$ and $J$ at all four endpoints.
+
+\section{Local dimension of the fit}\label{sec:rank}
+At A with $m_L^{(0)}$ fixed, change only $t$ by $+10^{-8}$ and
+solve Eq.~\eqref{cubic} again. For each $t$ in this segment, the cubic
+has opposite signs at $b=-1.388050$ and $b=-1.388040$. Its derivative
+with respect to $b$ keeps a strict sign throughout the box. On this
+branch a separate integer interval calculation gives
+\[
+ \Delta(\Delta m_{21}^2)\simeq +2.2872\times 10^{-13}\,{\rm eV}^2,\qquad
+ \Delta(\Delta m_{31}^2)\simeq -6.7674\times 10^{-13}\,{\rm eV}^2 .
+\]
+Both interval bounds exclude zero. This demonstrates sensitivity to $t$.
+To establish the dimension of the image we must also exclude
+compensating variations of the other seven coordinates.
+
+\paragraph{Eight functions of fitted data.}
+Split the inputs into two groups, $u=(A_u/y_t,A_d/y_b,\phi_1,\phi_2)$
+and $v=(t,c_\nu,m_L,m_R)$. We measure masses in eV and angles in radians.
+For $i,j\in\{1,2\}$ define
+\begin{equation}
+ Q_{ij}=\tr[(Y_u/y_t)^i(Y_d/y_b)^j]
+ =\sum_{\alpha,\beta}(\lambda^u_\alpha/y_t)^i
+       (\lambda^d_\beta/y_b)^j |V^{\rm CKM}_{\alpha\beta}|^2 .
+\end{equation}
+The signed spectra are fixed, so the four $Q_{ij}$ depend on the
+four CKM observables and are independent of $v$. Define
+\begin{align}
+ T&=400\,\mathrm{eV}^{-2}(MM^\dagger-\tfrac13\tr(MM^\dagger)I),
+ &P_e&=\frac{(Y_e-\ell_\mu I)(Y_e-\ell_\tau I)}
+ {(\ell_e-\ell_\mu)(\ell_e-\ell_\tau)},\nonumber\\
+ \mathcal B&=(\tr T^2,\tr T^3,\tr P_e T,\tr P_e T^2).
+ \label{block}
+\end{align}
+The spectrum of $T$ follows from $(0,\Delta m^2_{21},\Delta m^2_{31})$
+by subtracting the mean and rescaling. The last two traces weight
+its eigenvalues and their squares by $((1-p)(1-q),(1-p)q,p)$.
+Thus $\mathcal B$ uses only two splittings and two mixing angles.
+The absolute neutrino mass, $\theta_{23}^{\ell}$ and $\dd$ are
+unnecessary for this rank test.
+
+\paragraph{Eliminating the internal variables.}
+After solving the trace for $a$, set $w=(b,c_e)$ and impose
+\begin{equation}
+ \mathcal G=\left(10^4(\tr Y_e^2-\sum_i\ell_i^2),
+  10^{11}(\det Y_e-\prod_i\ell_i)\right)=0 .
+\end{equation}
+Use the polynomial in Eq.~\eqref{block} for $P_e$ also away from
+this surface. A nonsingular $\mathcal G_w$ fixes $w$ locally.
+Implicit differentiation at fixed $u$ then gives
+\begin{equation}
+ D_\ell=\det(\mathcal B_v-\mathcal B_w\mathcal G_w^{-1}\mathcal G_v)
+ =\frac{\det\partial(\mathcal G,\mathcal B)/\partial(w,v)}
+        {\det\mathcal G_w}.
+\end{equation}
+By block triangularity, the determinant of the restricted map to
+$(Q,\mathcal B)$ is $\det(Q_u)D_\ell$.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Case & $|\det Q_u|$ & $|\det\mathcal G_w|$ &
+$|\det\partial(\mathcal G,\mathcal B)/\partial(w,v)|$ & $|D_\ell|$\\
+\midrule
+A & $2.99\,10^{-19}$ & $0.16$ & $3.85\,10^{-6}$ & $2.39\,10^{-5}$\\
+B & $2.99\,10^{-19}$ & $0.063$ & $4.04\,10^{-8}$ & $6.38\,10^{-7}$\\
+\bottomrule
+\end{tabular}
+\caption{Strict lower bounds on absolute determinants over the two
+crossing brackets. Their magnitudes depend on the normalizations.}
+\label{tab:rank}
+\end{table}
+
+We propagate first derivatives by interval arithmetic and evaluate
+determinants by summing signed permutations. The bounds in
+Table~\ref{tab:rank} prove rank eight by composition with the
+nine-observable map. Hence seven smooth continuous parameters,
+even on finitely many branches, cannot generate this local image.
+The result concerns regular neighborhoods of these examples.
+It gives no sampling distribution for a fitted minimum.
+As a numerical check at the initial vectors, we also differentiate
+the nine observables by centered differences at high precision.
+Scaling each column by the absolute input and dividing each row
+by its code error gives smallest singular values of 19.67 at A
+and 11.63 at B.
+
+\section{Comparison with the numerical scan}\label{sec:scope}
+\paragraph{Three conventions for the nine pulls.} We take the three quark angles and quark phase in degrees, three
+leptonic mixing probabilities $\sin^2\theta_{ij}$ and the two neutrino
+mass-squared splittings from Eqs.~(20)--(22) of Ref.~\cite{cjj}.
+For the down quark we use $y_d=6.56\times10^{-6}$ from Eq.~(19)
+of Ref.~\cite{cjj} and the code~\cite{code}. With $v=174.104$ GeV
+this gives $m_d\simeq1.14$ MeV at the unification scale, as in
+Table~3 of Babu, Bajc and Saad~\cite{bbs}. Reading the $10^{-5}$
+unit in their Table~1 literally would give $11.4$ MeV. The two
+splittings and $\sin^2\theta_{12}$ agree with the 207.2-day JUNO
+result~\cite{juno}. The remaining angles use NuFIT 6.1 (IC23).
+We sum the squares of the pulls using the error on the side of each
+prediction. Taking the smaller width for each asymmetric error
+gives a conservative check within this diagonal prescription.
+The code uses slightly different inputs.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Case & $\dd$ & $\chi^2_{\rm sided}$ & $\chi^2_{\rm narrow}$ & $\chi^2_{\rm code}$\\
+\midrule
+A at $m_L^{(0)}$ & $89.999991^\circ$ & 0.716380 & 0.758624 & 0.729702\\
+A at a zero & $90^\circ$ & 0.716382 & 0.758626 & 0.729703\\
+B at a zero & $270^\circ$ & 4.211397 & 4.212203 & 4.187691\\
+\bottomrule
+\end{tabular}
+\caption{Nine-term statistic at the initial point A and at each crossing.}
+\label{tab:chi}
+\end{table}
+
+At the initial $m_L^{(0)}$ of A and B the public evaluator returns
+$\chi^2=0.72970154$ and $4.18768906$, respectively, at
+$\phi_d=3.10335633$ and $0.01507866$ rad (values shown rounded).
+Both examples satisfy the public global input bounds, with
+$|c_e|=2.497$ and $6.799$ to three decimals. The last column of
+Table~\ref{tab:chi} uses the program's constants in the interval
+calculation. Figure~\ref{fig:pulls} shows why B misses the tighter
+cut. The quark phase alone contributes $4.0423$ to the sided score
+and the other eight terms sum to $0.1691$. With the code inputs
+the respective contributions are $4.0371$ and $0.1506$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.96\linewidth]{pulls.pdf}
+\caption{Signed pulls at the certified crossings, using the experimental
+width on the side of the prediction. Positive values indicate predictions above the central value.}
+\label{fig:pulls}
+\end{figure}
+
+\paragraph{Re-evaluation of the two released tables.}
+For the two files labeled \texttt{mm} and \texttt{mp} we take
+the tuple consisting of $\chi^2$ and the six predictions in
+columns 13--18. Each file gives the same set of 21\,135 distinct
+tuples. With $\chi^2<4$ there are 4\,992. The nearest phases below
+and above $90^\circ$ are $79.552818^\circ$ and $128.121165^\circ$.
+Three entries exceed $250^\circ$. None lies in $[85^\circ,95^\circ]$
+at this cut. Two do at $\chi^2<10$. Figure~\ref{fig:phase} compares
+these data with the crossings.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.97\linewidth]{phase_scan.pdf}
+\caption{Released predictions~\cite{code} shown once per distinct
+tuple, with the two certified solutions marked by diamonds. Thick
+segments on the line at 4 show the intervals reported for the strict
+cut in Ref.~\cite{cjj}. A passes that cut and B passes the cut of 10.}
+\label{fig:phase}
+\end{figure}
+
+In our run, evaluating the stored roots in all 42\,270 rows with
+\texttt{so10\_scan.py} changes $\chi^2$ by less than
+$2.5\times10^{-11}$ and $\dd$ by less than $2.6\times10^{-11}$ degrees.
+The charged singular values agree to within $4.5\times10^{-13}$
+relative.
+
+Of the 42\,270 rows,
+32\,280 have $|c_e|\ge100$. The released root search applies
+a cut on $|c_e|$ that would reject these values. The stored entries
+can be evaluated directly. We do not infer which version or settings
+generated them.
+
+\section{Targeted solutions beyond the reported bands}\label{sec:profiles}
+\paragraph{Two search domains.}
+We take $\eta_e=-1$, $\xi_d=-1$ and both signs of $\eta_u$ and
+$\eta_d$. In the code box we use the public global input bounds,
+including $m_L\in[12,35]\ee$ and $m_R\in[0.4,1.7]\ee$.
+The Table~I box uses the open intervals in Ref.~\cite{cjj},
+in particular $0.1<m_L,m_R<100$ in eV, supplemented by $\phi_d$.
+We keep $A_u/y_t$ and $A_d/y_b$ in the ranges where the entries
+of the real representatives in Eq.~(2) are real. We identify phases
+modulo $2\pi$ and search $0.0002\le\phi_d\le\pi-0.0002$ in radians.
+We compare attainable vectors without attempting to replay the
+authors' two-stage optimization.
+
+\paragraph{Search and checks.}
+The effective Majorana mass for light-neutrino exchange is
+$m_{\beta\beta}=|(E^\dagger M E^*)_{11}|$.
+We target the phase in $5^\circ$ steps and $m_{\beta\beta}$ from
+0.60 to 1.60 meV in 0.025 meV steps. Each of the 113 targets
+has 23 starts per domain in the first pass. We use six nearby
+table entries, nine reference vectors and two random starts per quark
+sign pair. We keep $\zeta_e$ and the sign of $c_e$ fixed during a fit
+and track the nearest charged root in $b$. Four successive least-squares
+fits increase the weight of the target residual. We remove that residual
+from every reported score. The second pass starts from selected
+neighboring solutions.
+
+The 5\,628 starts give 3\,556 records within $0.1^\circ$ or
+0.0005 meV of their target and within $10^{-7}$ relative in the
+charged-lepton masses. We require $|c_e|<100$ and classify each vector
+by its coordinates in both domains, regardless of its starting box.
+This leaves 3\,493 records with 3\,278 distinct input vectors.
+We count 5\,275 nonconverged stages among completed attempts,
+including repeated starts. Neither convergence nor global optimality
+is needed to exhibit a solution. At 21 selected vectors a separate
+120-digit calculation using spectral projectors reproduces both
+statistics, all nine observables, $m_1$, $m_{\beta\beta}$ and $c_e$
+to within $3.6\times10^{-11}$ relative, and the phase to within
+$5.3\times10^{-11}$ degrees.
+
+\begin{figure}[!ht]\centering
+\includegraphics[width=.93\linewidth]{profiles.pdf}
+\caption{Lowest achieved code score in each target window.
+A marker gives an upper bound on the infimum within that window.
+Coincident markers overlap. Segments guide the eye. Thick horizontal
+bars show the intervals reported for $\chi^2<4$ in Ref.~\cite{cjj}.
+The vertical scale is truncated at 12. The sampled gaps give no
+lower bound on the fit statistic.}
+\label{fig:profiles}
+\end{figure}
+
+\paragraph{Phase targets.}
+In the code box, 37 of the 72 phase windows in
+Fig.~\ref{fig:profiles} admit
+$\chi^2_{\rm code}<4$. Their centers run from $40^\circ$ to
+$95^\circ$, $120^\circ$ to $220^\circ$ and $250^\circ$ to
+$265^\circ$ in $5^\circ$ steps. The wider box adds $100^\circ$,
+$105^\circ$, $330^\circ$, $335^\circ$ and $340^\circ$.
+Ref.~\cite{cjj}, pp.~7--8, describes a few $\eta_d=-1$ solutions
+near $320^\circ$--$330^\circ$ as marginal and reports that they
+disappear at the tighter cut. We find $\eta_d=-1$ solutions
+below four in each of the last three windows. Our counts concern
+discrete windows. No connected region is inferred.
+
+Requiring both statistics to lie below four on the same vector
+gives 36 and 41 windows, respectively. The difference is visible
+at $120^\circ$. The selected point, found in the wider search, has
+$m_L=17.355\ee$ and $m_R=0.6983\ee$ to the precision shown, inside
+the code box. It gives $\chi^2_{\rm code}=3.995$ and
+$\chi^2_{\rm sided}=4.008$. Near $265^\circ$ we obtain 3.740 and
+3.745 on the same vector. The best code score found in the
+$270^\circ$ window is 4.185. This leaves the question of an exact
+$270^\circ$ solution below four open.
+
+The $140^\circ$ window gives $\chi^2_{\rm code}\simeq0.011$.
+The lowest tabulated score is 0.46217. Starting from a separate
+reference fit and minimizing the nine-term statistic without a phase
+target, we obtain $\chi^2_{\rm code}<4.69\times10^{-5}$ at
+$\dd\simeq141.29939^\circ$ inside both boxes. The public evaluator
+gives the same value to the precision quoted. On this vector
+$\chi^2_{\rm sided}<4.19\times10^{-4}$. This is an upper bound
+on the minimum. Fitting the same data more closely gives no
+independent evidence for the texture. In limited checks with
+$\eta_e=+1$ or with the type-I term alone ($m_L=0$, outside
+Table~I), the selected starts failed to reach four. These tests
+exclude neither option.
+
+\paragraph{Mass targets.}
+In both boxes 11 of the 41 mass windows admit both scores below
+four on one vector per window. Their centers are $0.850$, $0.875$, $0.900$ and $1.150$ through
+$1.325$ in steps of $0.025$ meV. The intervals in Ref.~\cite{cjj}
+are $(0.84,0.87)$ and $(1.16,1.29)$ meV. Thus even the narrower
+search extends three of the quoted edges, while retaining the
+characteristic meV scale at these points.
+
+\paragraph{Exact targets.}
+A window need not contain its center in the attainable set.
+For the 21 checked vectors we therefore solve a second problem.
+For a phase target $\theta$, vary $m_L$ and bracket a zero of
+$Y\cos\theta-X\sin\theta$ with $X\cos\theta+Y\sin\theta>0$,
+where $Y=2J/(1-p)$. The sign of the latter expression excludes
+the opposite phase. For a mass target, scale $m_L$ and $m_R$ by
+the target divided by the reconstructed $m_{\beta\beta}$.
+This keeps the mixing fixed. We check the charged root, spectrum,
+bounds and scores by outward intervals after each change.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Target & Exact values & Box & $\chi^2_{\rm code}$ & $\chi^2_{\rm narrow}$\\
+\midrule
+$\dd$ (deg) & 40, 95, 125, 220, 250, 265 & C & $<3.741$ & $<3.769$\\
+& 120 & C & $<3.995$ & $<4.014$\\
+& 140 & C & $<0.0111$ & $<0.0138$\\
+& 270 & C & $<4.185$ & $<4.215$\\
+& 90 & T & $<0.119$ & $<0.125$\\
+& 100, 105 & T & $<3.426$ & $<3.848$\\
+& 330, 340 & T & $<3.720$ & $<3.789$\\
+& 335 & T & $<2.746$ & $<2.901$\\
+\midrule
+$m_{\beta\beta}$ (meV) & 0.850, 0.900, 1.150, 1.200 & C & $<3.389$ & $<3.501$\\
+& 1.325 & C & $<1.623$ & $<1.675$\\
+& 1.225 & T & $<0.436$ & $<0.444$\\
+\bottomrule
+\end{tabular}
+\caption{Certified upper bounds valid for every listed target in a row.
+C denotes a witness inside both boxes and T one inside the wider box
+only. Other witnesses for the same target may exist in the smaller box.}
+\label{tab:exact}
+\end{table}
+
+At $90^\circ$ in Table~\ref{tab:exact}, $m_R\simeq1.7972\ee$
+exceeds the code limit. At $335^\circ$, $\eta_d=-1$ and
+$(m_L,m_R)\simeq(66.49,2.656)\ee$. At $120^\circ$ the sided
+statistic lies between 4.008 and 4.009, so the change of decision
+at the cut also occurs at the exact phase.
+
+\paragraph{A continuous interval of masses.}
+Ref.~\cite{cjj}, p.~7, reports $m_1<3.7$ meV for the cut of 10.
+Our $1.325$ meV solution has $m_1>3.854$ meV and all three scores
+below 1.675. A whole interval extends both this lightest-mass
+range and the reported $m_{\beta\beta}$ range for the cut of four.
+
+Indeed, rescale both coefficients by $s>0$. Only the two mass-squared
+splittings $d_i$ change among the nine inputs, by a factor $s^2$.
+Each signed pull is continuous and piecewise linear in the splitting,
+with slope bounded by $1/\sigma_{i,\min}$. The triangle inequality gives
+\begin{equation}
+ \sqrt{\chi^2(s)}\le \sqrt{\chi^2(1)}+
+ |s^2-1|\left[\sum_{i=21,31}(d_i/\sigma_{i,\min})^2\right]^{1/2}.
+\end{equation}
+For each set of inputs the two ratios are less than 97 and 103.
+These bounds follow from the central values divided by the smaller
+widths, plus two, since the starting narrow and code scores are below
+four. The norm is thus less than 142. For $0.9976\le s\le1.0024$
+we have $\sqrt{\chi^2(s)}<1.295+142(1.0024^2-1)<1.978$.
+The starting coefficients, $m_L\simeq14.726\ee$ and
+$m_R\simeq0.589\ee$, remain inside both boxes after scaling.
+Since all light masses scale linearly, every value in
+\[
+ 1.32182\le m_{\beta\beta}/\mathrm{meV}\le1.32818
+\]
+is attainable with $m_1>3.844$ meV and all three scores below four.
+The construction only establishes inclusion of this interval.
+
+\section{A prediction conditional on eight measurements}\label{sec:conditional}
+A local rank of eight suggests an inverse question. Can the eight
+measurements used in Section~\ref{sec:rank} be fixed at their printed
+central values? If so, what is the ninth prediction? We use the four
+CKM inputs of Eq.~(20) of Ref.~\cite{cjj}, the splittings
+$(7.388\times10^{-5},2.509\times10^{-3})\,\mathrm{eV}^2$ and
+$(q,p)=(0.3036,0.02249)$. The starting vectors came from fits to all
+nine measurements, so this is a conditional calculation.
+
+\paragraph{Recovering the inputs.}
+Set $(Q,\mathcal G,\mathcal B)$ to their target values using the
+signed spectra and the ten variables $(u,w,v)$ of
+Section~\ref{sec:rank}. The four $Q_{ij}$ determine all CKM
+probabilities. Indeed, extending $i,j$ to $0,1,2$ gives the probability
+matrix multiplied on either side by invertible Vandermonde matrices
+of signed quark eigenvalues. The five additional entries are fixed
+by unitarity. The sign $J_q>0$ selects the phase. The two traces
+fix the characteristic polynomial
+$x^3-x\tr(T^2)/2-\tr(T^3)/3$ of $T$, hence its three distinct
+eigenvalues and the two splittings. The unit sum and the last two
+moments in Eq.~\eqref{block} give a second invertible Vandermonde
+system for the electron probabilities.
+
+\paragraph{Existence and prediction.}
+Let $f$ be the ten residuals, $a$ a rational center and $R$ a
+rational approximation to $Df(a)^{-1}$. On the closed cube
+$\|x-a\|_\infty\le h=10^{-30}$ the interval calculation gives
+\[
+ d=\|Rf(a)\|_\infty<2.08\times10^{-70},\qquad
+ L=\sup_x\|I-RDf(x)\|_\infty<8.84\times10^{-18}.
+\]
+Thus $L<1$ and $d+Lh<h$. The map $x\mapsto x-Rf(x)$ is a
+contraction into the cube. As $L<1$, $RDf(a)$ and hence $R$ are
+nonsingular. The unique
+fixed point in this cube solves $f=0$. The exact center and
+intervals are in the accompanying data, entry \texttt{1-28-14}.
+The signs are $\eta_u=\eta_d=+1$, $\eta_e=-1$ and
+$\zeta_d=\zeta_e=+1$, with $c_e>0$.
+Here $A_u/y_t\simeq0.84806$, $A_d/y_b\simeq0.83744$ and the
+solution is interior to both boxes. The bounds imply
+\begin{align*}
+ 0.4714967 &<\sin^2\theta_{23}^{\ell}<0.4714969,\\
+ 141.97516^\circ &<\dd<141.97518^\circ,\qquad
+ 1.19368<m_{\beta\beta}/\mathrm{meV}<1.19369 .
+\end{align*}
+The ninth measurement contributes the entire sided statistic,
+$\chi^2_{\rm sided}\simeq0.007752$. The code inputs give
+$\chi^2_{\rm code}\simeq0.009145$. At 120 digits we independently solve the charged
+constraints at the midpoints of the eight free coordinates. Relative
+residuals for the eight fixed inputs are below $1.4\times10^{-78}$.
+The selected root minimizes the code score among eight choices
+counting both signs of $\zeta_e$ and $c_e$ before the $|c_e|$ cut. The second starting point, \texttt{1-14-4},
+produced no certified cube at these central values. Uniqueness
+within the successful cube is local.
+
+\section{Can all nine inputs agree?}\label{sec:pair}
+Two different quark representatives need not both admit a lepton
+fit. We test whether both can reproduce exactly the same nine
+measurements, with all charged spectra and signs held fixed.
+Multiple predictions of $\dd$ at fixed inputs are known in other
+$\so$ settings. For example, Buccella et al.~\cite{buccella} found
+pairs with opposite phase signs under a compact heavy-neutrino
+spectrum condition. In our first pair the two phases have positive sine and
+opposite cosines.
+
+\paragraph{Choice of targets.}
+We take the signs of Section~\ref{sec:conditional}. An initial
+attempt to fix seven inputs at their printed central values gave
+no certified pair. Starting from the same two fits, we minimized
+the squared norm of the mean of their nine code pulls plus the
+squared norm of their difference weighted by $\kappa^2$. Raising $\kappa$
+from 2 through 30 and $10^3$ to $10^5$ reduced the largest absolute
+pull difference below $1.6\times10^{-9}$. We used this numerical
+comparison to choose seven exact decimal targets.
+\begin{align*}
+ (\theta^q_{12},\theta^q_{13},\theta^q_{23})&=
+ (13.029102975,0.240649191,2.764324364)^\circ,\\
+ (q,p)&=(0.2966468434,0.02241801366),\\
+ (\Delta m^2_{21},\Delta m^2_{31})&=
+ (7.40446169\times10^{-5},2.505726662\times10^{-3})\,\mathrm{eV}^2 .
+\end{align*}
+Agreement between the fits fixes the two remaining measurements,
+$\delta_q$ and $r$, locally. Neither $\dd$ nor $m_{\beta\beta}$ is targeted.
+
+\paragraph{Exact equality.}
+Use the ten equations of Section~\ref{sec:conditional} on each
+branch, introducing one common unknown $\omega$ for the change
+in $|V_{cd}|^2$ from its value at $\delta_q=69.14915312^\circ$.
+At fixed quark angles only the $cd,cs,td,ts$ probabilities change,
+by $\omega,-\omega,-\omega,\omega$. Thus the target for each
+$Q_{ij}$ is affine in $\omega$. Set
+$P_\mu=(Y_e-\ell_e I)(Y_e-\ell_\tau I)/
+[(\ell_\mu-\ell_e)(\ell_\mu-\ell_\tau)]$.
+For the prescribed eigenvalues $t_1<t_2<t_3$ of $T$, the last
+equation equates the two values of
+\[
+ h_\mu=\frac{\tr[P_\mu(T-t_1I)(T-t_2I)]}{(t_3-t_1)(t_3-t_2)} .
+\]
+On a solution this is $|U_{\mu3}|^2=(1-p)r$. The system of 21
+equations therefore enforces equality of all nine data. It requires
+no inference from the overlap of rounded intervals.
+
+\paragraph{Two solutions.}
+The same interval test as in Section~\ref{sec:conditional}
+gives $d<2.01\times10^{-68}$ and $L<7.14\times10^{-16}$ at
+radius $10^{-30}$ in 21 coordinates. The full cube is given in
+the accompanying data. Both solutions are interior to both boxes.
+They share
+\[
+ \delta_q\simeq69.14915360^\circ,\quad r\simeq0.460809503,\qquad
+ \chi^2_{\rm code}\simeq1.89503,\quad
+ \chi^2_{\rm sided}=\chi^2_{\rm narrow}\simeq1.99210 .
+\]
+They have opposite signs of $\sin\phi_1$, exhausting the two
+quark classes for this choice of spectra and CKM data
+(Appendix~\ref{app:quark}). As a check, the two ratios
+$(A_u/y_t)/(A_d/y_b)$ agree at $\rho\simeq1.01253$, as required by
+the common real root. Table~\ref{tab:pair} shows their different
+predictions. Repeating the 120-digit midpoint check of Section~7
+on both branches gives agreement to within $2.2\times10^{-78}$
+relative in all nine observables. On each branch the selected charged
+root has the lowest code score among the eight choices.
+
+\begin{table}[!ht]\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & $\sin\phi_1>0$ & $\sin\phi_1<0$\\
+\midrule
+$A_u/y_t$ & 0.846742 & 0.417178\\
+$A_d/y_b$ & 0.836261 & 0.412014\\
+$t$ & $-27.58087$ & $-32.20678$\\
+$c_e$ & 11.71810 & 12.12633\\
+\midrule
+$\dd$ (deg) & $(136.10618,136.10620)$ & $(75.40063,75.40065)$\\
+$J$ & 0.0231061 & 0.0322505\\
+$m_1$ (meV) & 1.781292 & 1.316940\\
+$m_{\beta\beta}$ (meV) & 1.189430 & 0.844911\\
+\bottomrule
+\end{tabular}
+\caption{Two solutions with identical fitted data. The open intervals
+enclose the phases. Other entries are rounded. The first four rows
+identify the solutions in the positive overall sign convention.}
+\label{tab:pair}
+\end{table}
+
+\paragraph{A physical distinction.}
+Some flavor symmetry assumptions give sum rules for $\cos\dd$
+in terms of mixing angles~\cite{girardi}. In the present fit even
+the nine data together with the charged spectra, their signs and
+the sign of $J$ do not fix the sign of $\cos\dd$. In Eq.~\eqref{invs}
+the common $K$ exceeds $0.065$, and the two cosines lie below
+$-0.70$ and above $0.24$, respectively. Thus $|U_{\mu1}|^2$
+differs by more than $0.06$. The change in $|U_{\mu2}|^2$ is equal
+and opposite since $|U_{\mu3}|^2$ stays fixed (Fig.~\ref{fig:pair}).
+
+\begin{figure}[!ht]\centering
+\includegraphics[width=.94\linewidth]{pair.pdf}
+\caption{The two phases on the upper unit semicircle and the muon
+flavor fractions of the three mass eigenstates. The two markers
+coincide for $\nu_3$. Lines join predictions for the same state.}
+\label{fig:pair}
+\end{figure}
+
+\paragraph{Dimension of the intersection.}
+The contraction bound makes the joint Jacobian invertible.
+In each branch the two $\mathcal G$ rows are independent, and
+its ten columns in the joint system are independent. Hence the
+nine data have rank eight on each local charged constraint surface.
+Here one may replace $h_\mu$ by the physical probability when
+differentiating. Varying the $t_i$ adds combinations of the two
+trace rows on each branch, since the simple eigenvalues depend
+smoothly on those traces. Likewise, using the actual charged
+eigenvalues in the polynomial projectors adds combinations of
+the two $\mathcal G$ rows, since the charged trace is fixed.
+
+Keep the four constraint rows and the nine differences of the data
+rows. These 13 independent combinations have zero $\omega$ column.
+Consequently the difference of the data maps has rank nine on the
+product of the two constraint surfaces. Their eight-dimensional
+images intersect transversely in dimension seven. By the implicit
+function theorem the seven specified data vary freely in a local
+neighborhood, with the other two adjusting in common. The strict
+phase and mass separations persist locally. The same argument
+allows sufficiently small common changes of the charged spectra.
+We give no bound on these changes and make no claim of multiplicity
+for arbitrary nine inputs.
+
+\paragraph{A finite interval along the intersection.}
+Scale both $m_L,m_R$ in both solutions by the same $s>0$.
+The two splittings change in common. Put $z=s^2-1$ and denote
+the two initial splittings by $d_i$ and their fit centers by $D_i$.
+For the narrow and code statistics, let $a_i=d_i/\sigma_i$ and
+$h_i=(d_i-D_i)/\sigma_i$. In both cases
+\[
+ 94<a_{21}<95,\quad 92<a_{31}<101,\qquad
+ .21<h_{21}<.212,\quad -.131<h_{31}<-.121 .
+\]
+Thus $6<a\cdot h<10$ and $a\cdot a<19226$. For $|z|\le.0095$,
+\[
+ \chi^2(s)=\chi^2(1)+2z\,a\cdot h+z^2 a\cdot a
+ <1.993+20(.0095)+19226(.0095)^2<3.92 .
+\]
+The sided statistic is bounded by the narrow one. Both solutions
+remain in both boxes since $0.995<s<1.005$ and initially
+$16<m_L/\mathrm{eV}<33$ and $0.76<m_R/\mathrm{eV}<1.64$.
+The phases stay fixed and the effective masses remain more than
+$0.34$ meV apart. This gives a finite range in one direction.
+
+\paragraph{Two lepton solutions within one quark class.}
+The previous ambiguity might appear to come from choosing between
+the two quark representatives. To test this, we now share
+$(A_u,A_d,\phi_1,\phi_2)$ exactly. A variation in $t$ changes the
+common rephasing in Eq.~\eqref{phase}, so the two lepton
+reconstructions can still differ. We keep the spectral signs
+and allow opposite signs of $c_e$.
+
+Two fits from the same seeds, with and without phase targets,
+gave scores of 5.09 and 4.74 in the code convention. Both miss
+the tighter cut of 4. We use the second fit to choose seven targets
+for the main cut of 10 in Ref.~\cite{cjj}. Their exact decimals
+are in the accompanying data (\texttt{same\_class.json}).
+We count the four quark moments once, with the origin of $\omega$
+at $\delta_q=73.89998343717^\circ$. The remaining equations are
+the six lepton equations on each branch and equality of $h_\mu$.
+For this system of 17 equations in 17 unknowns we obtain
+$d<2.016\times10^{-69}$ and $L<3.969\times10^{-17}$ at radius
+$10^{-30}$. The implicit function theorem again allows small
+changes of the seven data. The common solution has
+$\delta_q\simeq73.89998344^\circ$, $r\simeq0.4890306032$ and
+\[
+  (\chi^2_{\rm sided},\chi^2_{\rm narrow},\chi^2_{\rm code})
+  \simeq(4.58331,5.17912,4.74004).
+\]
+Both solutions are interior to both parameter boxes.
+The 120-digit midpoint check of Section~7 gives agreement to within
+$2.3\times10^{-79}$ relative in all nine observables. On each branch
+the selected charged root has the lowest code score among the eight
+choices.
+
+\begin{table}[!ht]\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& $c_e<0$ & $c_e>0$\\
+\midrule
+$t$ & $-146.01260$ & $591.41439$\\
+$c_e$ & $-23.79570$ & $57.54800$\\
+$\dd$ (deg) & $(205.92986,205.92988)$ & $(254.56295,254.56297)$\\
+$J$ & $-0.01472774$ & $-0.03246598$\\
+$m_1$ (meV) & $1.778844$ & $2.420253$\\
+$m_{\beta\beta}$ (meV) & $1.257518$ & $1.260012$\\
+\bottomrule
+\end{tabular}
+\caption{A single quark class with two lepton solutions at the same
+nine fitted observables. Both have $(A_u/y_t,A_d/y_b)\simeq
+(0.846046,0.840884)$ and $(\phi_1,\phi_2)\simeq(1.547190,1.417286)$
+in radians.}
+\label{tab:sameclass}
+\end{table}
+
+\paragraph{A vacuum oscillation test.}
+The effective masses in Table~\ref{tab:sameclass} differ by less
+than $0.0025$ meV, yet the magnitudes of $J$ differ by a factor
+greater than 2.2. Put $x_{ij}=\Delta m^2_{ij}L_{\rm bas}/(4E)$.
+In three-flavor vacuum propagation the magnitude of the CP-odd
+difference $P(\nu_\mu\to\nu_e)-P(\bar\nu_\mu\to\bar\nu_e)$
+is $16|J\sin x_{21}\sin x_{31}\sin x_{32}|$~\cite{cposc}.
+The two fits share the kinematic factor and both have $J<0$.
+At $x_{31}=(2n+1)\pi/2$ their predictions therefore differ by
+\[
+ 8|J_1-J_2|\left|\sin\!\left((2n+1)\pi
+             \frac{\Delta m^2_{21}}{\Delta m^2_{31}}\right)\right|.
+\]
+This exceeds 0.013 for $n=0$ and 0.038 for $n=1$, using
+$|J_1-J_2|>0.01773$ and a splitting ratio between 0.02939 and
+0.02940. These are differences of probabilities in vacuum.
+Experimental sensitivity also depends on matter effects, fluxes,
+energy resolution and uncertainties.
+
+\section{Scope and conclusions}
+The eighth coordinate in the code matters locally. Fixing eight
+central values yields $r\simeq0.47150$ in one neighborhood. At
+other data, two solutions agree exactly on all nine measurements
+and differ by over $60^\circ$ in phase and $0.34$ meV in
+$m_{\beta\beta}$. Within one quark class the phase can still
+differ by over $48^\circ$ with the same nine measurements and
+a difference in $m_{\beta\beta}$ below $0.0025$ meV. The latter
+pair passes the cut of 10 only. We also reach $335^\circ$ with $\eta_d=-1$ and
+$\chi^2<3$, and an interval above $m_{\beta\beta}=1.32$ meV
+with $m_1>3.84$ meV and $\chi^2<4$. The search gives no exclusion
+beyond these examples.
+
+\paragraph{Experimental scope.}
+Table~\ref{tab:profiles3D} uses two normal-ordering NuFIT 6.1 profiles~\cite{nufit}.
+IC23 omits SK atmospheric data and IC24 includes them. At each
+phase the 3D comparison also fixes $r$ and $\Delta m^2_{31}$.
+For these correlations in other mixing schemes see Ref.~\cite{gkz}.
+NuFIT 6.1 includes 59.1 days of JUNO data. We interpolate linearly
+along each axis and keep the scores separate because the datasets
+overlap. This comparison does not update the global fit.
+
+\begin{table}[!ht]\centering\small
+\setlength{\tabcolsep}{6pt}\setlength{\unitlength}{2.0pt}
+\newcommand{\jointentry}[1]{#1 & \makebox[62pt][l]{\color[rgb]{.12,.33,.52}\rule{#1\unitlength}{.72ex}}}
+\begin{tabular}{@{}lrrr@{\quad}lrr@{\quad}l@{}}
+\toprule
+&&\multicolumn{3}{c}{IC23}&\multicolumn{3}{c}{IC24}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+$\dd$ & $\chi^2_{\rm narrow}$ & 1D &\multicolumn{2}{l}{3D}&1D&\multicolumn{2}{l}{3D}\\
+\midrule
+$90^\circ$ (A) &0.759&11.18&\jointentry{23.80}&14.79&\jointentry{26.55}\\
+$270^\circ$ (B) &4.212&3.73&\jointentry{3.95}&2.72&\jointentry{2.87}\\
+\addlinespace[2pt]
+$136.106^\circ$ &1.992&5.42&\jointentry{17.78}&6.68&\jointentry{18.69}\\
+$75.401^\circ$ &1.992&11.26&\jointentry{26.23}&15.48&\jointentry{29.71}\\
+\addlinespace[2pt]
+$205.930^\circ$ &5.179&0.002&\jointentry{1.44}&0.09&\jointentry{1.23}\\
+$254.563^\circ$ &5.179&2.89&\jointentry{5.56}&2.02&\jointentry{4.69}\\
+\addlinespace[2pt]
+$220^\circ$ &3.290&0.38&\jointentry{0.83}&0.14&\jointentry{0.21}\\
+$250^\circ$ &3.063&2.56&\jointentry{3.64}&1.75&\jointentry{2.47}\\
+\bottomrule
+\end{tabular}
+\caption{Separate comparisons at the same solutions. The last two
+groups give $\Delta\chi^2$ for the phase alone and for the atmospheric
+triple. Bars show the 3D values on a common scale.}
+\label{tab:profiles3D}
+\end{table}
+
+Both members of the first pair are disfavored in the joint projection.
+Over the entire common rescaling interval, the interpolated 3D
+values lie in $[16.56,21.26]$ and $[18.32,21.30]$ at $136.106^\circ$
+(IC23 and IC24), versus $[25.78,28.60]$ and $[29.71,31.20]$
+at $75.401^\circ$. All grid nodes used for the former lie below
+22.30 and those for the latter above 24.58.
+Within the single class in Table~\ref{tab:sameclass} both profiles
+favor $205.930^\circ$. All eight nodes of its cell give values below
+1.69 (IC23) and 1.50 (IC24), while those at $254.563^\circ$
+are above 4.54 and 3.60, respectively.
+Two further solutions give small values,
+one just beyond the upper edge of the reported band ($220^\circ$)
+and one well outside it ($250^\circ$). At $250^\circ$ the IC23
+nodes range from about 3.33 to 4.03.
+We assign no significance to score differences. The results assume
+fixed-scale inputs without a scalar potential or threshold matching.
+
+\paragraph{Sensitivity to the charged inputs.}
+The band comparison above uses Ref.~\cite{cjj} throughout.
+To test how far it carries over, we fixed new charged spectra at
+the same $2\times10^{16}\GeV$. At $M_Z=91.1879\GeV$ we used
+SMDR 1.3 with 2026 inputs~\cite{smdr}, and the full summer
+2026 UTfit results~\cite{utfit} for three sines and $\delta_q$.
+We evolved the Yukawa matrices and gauge couplings in the
+Standard Model at two loops, with the quartic at one loop and
+no intermediate thresholds~\cite{lx}. We set $\Delta m_{\rm MC}=0$ in PDG
+Eq.~(10.37)~\cite{smdr} and omit the top mass conversion uncertainty.
+
+Both checks below evolve the CKM inputs of Ref.~\cite{ahs}.
+Our one-loop result at $10^{16}\GeV$ differs from Table~2
+of Ref.~\cite{ahs} by less than 0.00383 in absolute log ratios.
+That work describes two-loop running after Eq.~(2.8).
+Our two-loop check of charged masses at $10^{12}\GeV$ gives
+a bound of 0.00512 against Ref.~\cite{hz}, which neglects CKM
+running. Neither comparison estimates high-scale matching errors.
+
+For each CKM output we shifted each input up and down by one
+marginal error, then added the four half-differences in quadrature. We held the
+spectra fixed and kept the five neutrino pulls of the narrow
+statistic. The updated $\theta^q_{23}$ and $\delta_q$ are
+approximately $2.677^\circ\pm0.022^\circ$ and
+$65.43^\circ\pm1.15^\circ$. The original width of $\delta_q$ was $3.09^\circ$. Thus the
+comparison changes the weight as well as the center of this pull.
+We continued only A and B in five
+equal steps in the inputs, then tightened the phase constraint.
+The constraint does not enter the score.
+For the decimals in the accompanying data, a separate interval
+calculation gives an exact $90^\circ$ crossing with
+$4.860<\chi^2<4.861$. At the endpoint from B, within
+$10^{-5}$ degrees of $270^\circ$, we get $\chi^2\simeq35.94$.
+The largest pulls are now those of $\delta_q$, about
+$-2.05$ and $+5.45$, respectively. Neither continuation
+reproduces a score below four. These two starts provide no global exclusion.
+
+\paragraph{Consequences for the mass ordering.}
+The shared zeros exclude a massless lightest neutrino under
+the original normal-ordering cut of four. For inverted ordering
+Appendix~\ref{app:leptons} gives a separate bound. Combining
+the two lepton rows with the original quark data and the program
+ranges for $m_L,m_R$ forces $\sum m_i>0.430\ee$.
+This exceeds the inverted-ordering upper limit in the
+$\Lambda$CDM analysis of Ref.~\cite{desi}. The conclusion depends
+on both the range restriction and the cosmological assumptions.
+
+\paragraph{Code and data availability.}
+The accompanying material gives the input decimals, signs, roots,
+figure data, checks against Ref.~\cite{code} and interval proofs.
+The certificates and the NuFIT table reader require only the
+Python standard library. The repository address for the analysis is
+\url{https://github.com/Javilop/utzt-so10-maximal-cp}.
+The README maps each figure and table to its calculation.
+Refs.~\cite{code,nufit} provide the external code and atmospheric tables.
+
+\paragraph{Use of AI.}
+Under the author's direction, Claude and ChatGPT assisted with
+literature searches, derivations, code, numerical checks, figures
+and drafting.
+
+\smallskip\noindent
+\textcopyright\ 2026 Javi Lopez. Manuscript licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+
+\clearpage
+\appendix
+\section{Counting the quark representatives}\label{app:quark}
+A common weak-basis transformation can impose three zeros.
+The fourth zero in the parallel Hermitian pattern requires a
+condition on the data~\cite{branco,costa}. For related questions on
+simultaneous similarity and zero patterns see Ref.~\cite{djokovic}.
+Earlier studies~\cite{fx,xz,xzhao} explored the hierarchy and allowed regions. Giraldo~\cite{giraldo}
+solves directly for parallel zeros in a particular example.
+Ref.~\cite{cjj}, p.~7, finds two concentrations in $(A_u,A_d)$.
+We give a count for each fixed CKM matrix throughout its fit region.
+
+\paragraph{Statement.}
+Fix the quark spectra of Eq.~(19) of Ref.~\cite{cjj}, either choice
+of each $\eta_u,\eta_d$, positive overall signs and any CKM matrix
+with $\chi_q^2<10$ in either input convention. There are exactly
+two pairs of Hermitian quark matrices with common zeros 11 and 13,
+up to common diagonal rephasing. Both lie strictly inside the
+default first-stage bounds on $A_u,A_d$ in Ref.~\cite{code} and
+give rank four for the quark mixing map. Thus the quark zeros
+alone exclude no CKM data in this domain. Rephasings used in
+this count need not preserve the real $\so$ relations in Eq.~\eqref{rel}.
+
+\paragraph{Construction.}
+In the up-quark mass basis normalize each matrix by its largest
+Yukawa coupling. Write $u=y_u/y_t$, $c=y_c/y_t$, $d=y_d/y_b$,
+$s=y_s/y_b$ and $V=V^{\rm CKM}$. Put
+\[
+ M_u=\operatorname{diag}(-\eta_u u,\eta_u c,1),\qquad
+ M_d=V\operatorname{diag}(-\eta_d d,\eta_d s,1)V^\dagger .
+\]
+Consider
+\begin{align}
+ f(x)&=\det(xI-M_d^{-1}M_u)=x^3-a_1 x^2+a_2 x-k,\nonumber\\
+ a_1&=\tr(M_d^{-1}M_u),\quad a_2=k\tr(M_u^{-1}M_d),\quad k=uc/(ds).
+\end{align}
+All coefficients are real. In any texture basis, write
+$L=xM_d'-M_u'$ for the transformed matrix pencil. Then
+\[
+ \det L=-L_{33}L_{12}L_{21}.
+\]
+The three denominators in the root ratios are nonzero by
+invertibility of $M_d$. If the roots are simple, the last two
+factors must give a nonreal conjugate pair. The real root is
+$\rho=(A_u/y_t)/(A_d/y_b)$.
+
+For each nonreal root $\lambda$ take a unit vector $w$ in the
+kernel of $M_u-\lambda M_d$. The identity
+$w^\dagger M_u w=\lambda w^\dagger M_d w$ forces both expectation
+values to vanish. Thus $w\perp M_d w$. Choose $w$, $M_d w/\|M_d w\|$
+and a unit vector orthogonal to both as the new basis. The third
+vector is orthogonal also to $M_u w=\lambda M_d w$, giving the 13
+zero in both sectors. A simple root has a one-dimensional kernel,
+so the columns are fixed up to phases. Conversely, in any texture
+basis the first column satisfies $M_u w=\lambda M_d w$ with
+$\lambda=(M_u')_{21}/(M_d')_{21}$. This ratio is invariant under
+column phases. Thus the two constructions are inequivalent and exhaustive.
+
+\paragraph{Criterion for general spectra.}
+For arbitrary invertible Hermitian $M_u,M_d$ of size three with
+$\det[M_u,M_d]\ne0$, let $\Delta$ be the discriminant of $f$.
+The number of classes is two, one or zero for $\Delta<0$,
+$\Delta=0$ or $\Delta>0$, respectively. The commutator condition
+holds for simple signed spectra and $J_q\ne0$ by the Jarlskog
+identity~\cite{jarlskog}. For $\Delta\ne0$ the condition is
+unnecessary. The construction above covers $\Delta<0$, and
+three real simple roots preclude the texture by factorization.
+
+If $\Delta=0$, let $\rho$ be the repeated real root, possibly
+triple. The ratio from the first column must be $\rho$.
+The matrix $C=\rho M_d-M_u$ has rank two. Otherwise
+$[C,M_d]=-[M_u,M_d]$ would have rank at most two. Thus
+$\operatorname{adj}C=\gamma ww^\dagger$ with $w$ a unit
+kernel vector and $\gamma\ne0$. Differentiating the determinant,
+\[
+ 0=(\det M_d)f'(\rho)=\tr((\operatorname{adj}C)M_d)
+ =\gamma w^\dagger M_d w .
+\]
+Hence $w^\dagger M_u w=0$ as well, and the same construction
+gives exactly one class. At $\Delta=0$ the rank condition matters,
+as $M_u=M_d=I$ illustrates.
+
+\paragraph{Uniform root count.}
+Each absolute quark pull is below $\sqrt{10}<3.17$.
+In radians, both input sets imply
+$.2254<\theta^q_{12}<.2294$, $.00378<\theta^q_{13}<.0047$ and
+$\theta^q_{23}<.051$. In particular
+$.0498<\sin^2\theta^q_{12}<.0519$ by the cubic and quintic Taylor
+bounds. Writing $P_{ij}=|V_{ij}|^2$, the triangle inequality gives
+\begin{align*}
+ P_{ub}&<.000023,&P_{cb}&<.00261,\\
+ P_{td}&<(.228\cdot.051+.0047)^2<.00027,&
+ P_{ts}&<(.051+.228\cdot.0047)^2<.0028.
+\end{align*}
+Unitarity gives $P_{tb}>.997$, $.0495<P_{cd}<.052$ and
+$P_{cs}>.945$. For $\epsilon=\eta_u\eta_d$, the traces are
+\begin{align*}
+ a_1={}&P_{tb}+\eta_d(P_{ts}/s-P_{td}/d)+\eta_u(cP_{cb}-uP_{ub})\\
+     &+\epsilon[(u/d)P_{ud}-(u/s)P_{us}-(c/d)P_{cd}+(c/s)P_{cs}],\\
+ a_2/k={}&P_{tb}+\eta_d(sP_{ts}-dP_{td})+\eta_u(P_{cb}/c-P_{ub}/u)\\
+     &+\epsilon[(d/u)P_{ud}-(s/u)P_{us}-(d/c)P_{cd}+(s/c)P_{cs}].
+\end{align*}
+For $a_1$ the two parentheses and square bracket have absolute values
+below $.235$, $.00001$ and $.016$, respectively. For the last
+bound use $2.78<c/d<2.79$ and $.147<c/s<.148$. Thus $.74<a_1<1.252$.
+In $a_2/k$ the two parentheses have absolute values below $.00007$
+and $3.9$. The first two terms of its square bracket satisfy
+\[
+ \left|dP_{ud}-sP_{us}\right|/u
+ = \cos^2\theta^q_{13}\,\frac{d+s}{u}
+ \left|d/(d+s)-\sin^2\theta^q_{12}\right|<7
+\]
+since $(d+s)/u<3900$ and $.0502<d/(d+s)<.0503$.
+The remaining two terms together have magnitude below $6.8$.
+Hence $|a_2/k|<19$. With $.00075<k<.00077$ this gives $|a_2|<.015$.
+
+For $x\le3a_1/4$, $f(x)\le-a_1 x^2/4+a_2 x-k\le a_2^2/a_1-k<0$.
+For $x\ge3a_1/4$, $f'(x)\ge3a_1^2/16-|a_2|>0$. This proves that
+there is one simple real root and one nonreal conjugate pair.
+
+\paragraph{Global quark bounds.}
+Put $a_u=A_u/y_t$, $a_d=A_d/y_b$ and $D=M_d$ in the up mass
+basis. Since $f(.70)<0<f(1.28)$, we have $.70<\rho<1.28$
+and $.024<|\lambda|=\sqrt{k/\rho}<.0332$. We also have
+$.00339<|D_{tu}|<.005$, $|D_{tc}|<.053$, $|D_{tt}|\le1$.
+Indeed $|V_{tb}|>.998$, $|V_{ub}|>.0037$ and
+\[
+ |D_{tu}-V_{tb}V_{ub}^*|<.022\cdot.053\cdot.228+.0012\cdot.017 .
+\]
+The last row of $M_u w=\lambda D w$ and $w^\dagger M_u w=0$ imply
+\[
+ |w_t|<.035(.005+.053|w_c|),\qquad
+ .056|w_c|<\sqrt u+|w_t|<.00245+|w_t| .
+\]
+Hence $|w_c|<.049$, $|w_t|<.00027$ and $|w_u|>.998$. Applying
+the reverse triangle inequality to the same row and projecting
+onto the bottom eigenvector gives
+\begin{align*}
+ |w_t|&>\frac{.024}{1+.024}(.00339\cdot.998-.053\cdot.049)>.000018,\\
+ |(V^\dagger w)_b|&>.0037\cdot.998-.051\cdot.049-.00027>.0009 .
+\end{align*}
+By the texture determinant and the diagonal form of $M_u$,
+\[
+ \frac{uc}{a_u}=\|M_u w\|^2
+ =uc+(1+\eta_u u)(1-\eta_u c)|w_t|^2 .
+\]
+The last equality follows by taking the expectation of
+$M_u^2+\eta_u(u-c)M_u-ucI$. Use the analogous identity for
+$d,s$ with $V^\dagger w$, and $a_d=a_u/\rho$. Substitution gives
+\[
+ .20<a_u<.985,\qquad .15625<a_d<.972 .
+\]
+Both 23 entries are therefore nonzero by Eq.~(2). In particular
+$A_u>.0856$ and $A_d>.00089$. The default first-stage bounds
+$[.08,.58]$ and $[.0008,.012]$ in Ref.~\cite{code} cannot remove
+either solution. This says nothing about the local windows around
+the seeds used at the second stage or about lepton constraints.
+
+\paragraph{Phase coordinate.}
+The two classes share $\rho$ and $\cos\phi_1$ and have opposite
+signs of $\sin\phi_1$. Indeed the nonreal roots have squared modulus
+$k/\rho$ and arguments $\pm\phi_1$. Since $\rho>3a_1/4>.555$,
+\[
+ |\cos\phi_1|=\frac{|a_2-k/\rho|}{2\sqrt{k\rho}}
+ <\frac{.015+.00077/.555}{2\sqrt{.00075\cdot.555}}<.41 .
+\]
+In particular the first link of Eq.~\eqref{phase} has no singularity
+at finite real $t$. The two simple nonreal roots can be followed
+smoothly. Their one-dimensional kernels have smooth local unit
+sections, obtained for example by normalizing a nonzero column
+of the adjugate. Since neither 23 entry vanishes, the two 33
+entries and the two phase differences modulo $2\pi$ furnish
+a smooth local inverse to the quark mixing map on each branch.
+The map thus has rank four throughout the stated region.
+
+\section{Parallel zeros in the lepton sector}\label{app:leptons}
+
+Here we retain only the zeros at 11 and 13 of the Hermitian
+charged matrix $Y_e=V_e L V_e^\dagger$ and complex symmetric light
+matrix $M=V_\nu\,\mathrm{diag}(m_i)V_\nu^T$. Put
+$L=\mathrm{diag}(\ell_e,\ell_\mu,\ell_\tau)$, with any signs and
+$|\ell_\alpha|=y_\alpha>0$, and $U=V_e^\dagger V_\nu$.
+These are the parallel class-I textures of Ref.~\cite{leptonwb}.
+That work reported numerical lower limits with the inputs then
+available. Dev et al.~\cite{devparallel} studied lower bounds as a
+function of the reactor angle. Ref.~\cite{cebola} found viable examples for both
+orderings. We first derive necessary bounds at a common scale, allowing
+arbitrary phases. We then impose the quark constraints.
+
+\paragraph{Two rows.}
+Here $V_e$ denotes the diagonalizer called $E$ in Section~3. Let $a,v$ be the first two rows of $V_e$, and $x=aU$, $w=vU$
+the corresponding rows of $V_\nu$. The first rows of the two
+diagonalization equations and the 22 cofactor of $Y_e$ give
+\begin{align}
+ aL=(Y_e)_{12}v,\quad aLa^\dagger=vL^{-1}v^\dagger=0,\quad
+ m_i x_i=M_{12}\bar w_i,\quad \sum_i m_i x_i^2=0 .
+ \label{eq:rows}
+\end{align}
+Only the charged matrix has been inverted.
+
+\paragraph{Normal ordering.}
+With either charged input table in this paper, a score below four
+in any of the three original neutrino width conventions implies
+$m_1>10^{-7}\ee$. This conservative bound excludes an exactly
+massless neutrino. The lower edge of a numerical sample can be much
+higher. To prove the bound, write $D=\Delta m_{21}^2$ and
+$H=\Delta m_{31}^2$ in $\mathrm{eV}^2$. The oscillation pulls give
+\begin{align*}
+ .2908\le q\le.3164,\quad .438\le r\le.504,\quad .02135\le p\le.02363,\\
+ 7.2313\le10^5D\le7.5445,\qquad 2.455\le10^3H\le2.563 .
+\end{align*}
+At both input centers $G=(D/H)^{1/4}\sqrt{q(1-p)}-\sqrt p>.0756$.
+Over this box the absolute derivatives in $q,p,D,H$ times their
+largest respective errors are below $.00248,.00203,.00064,.00065$.
+The norm of these bounds is below $.00334$. Integrating along the
+segment from the center and using the pull norm below two gives
+$G>.0756-2(.00334)=.06892$.
+
+Suppose $m_1\le10^{-7}\ee$. The charged constraints in Eq.~\eqref{eq:rows} imply
+\[
+ |a_\tau|\le.244|a_\mu|+.017,\qquad
+ |v_e|\le.069\sqrt{|v_\mu|^2+.06|v_\tau|^2}.
+\]
+Write $\xi^2=|x_2|^2+|x_3|^2$. Since
+$|U_{\tau1}|>.25$ and $|U_{\mu1}|<.52$ by the triangle inequality,
+$\xi\le.08$ would imply
+$|a_\tau|>.25\sqrt{1-.08^2}-.08>.169$ and $|a_\mu|<.60$,
+a contradiction. Set $k=\sqrt{m_2/m_3}<.420$ and
+$A=m_2|x_2|^2$, $B=m_3|x_3|^2$. Then
+\[
+ |A-B|\le m_1,\qquad A+k^2B=m_2\xi^2,\qquad
+ B\ge (m_2\xi^2-m_1)/(1+k^2)>4.6\times10^{-5}\ee .
+\]
+Thus $M_{12}w_3^*\ne0$. For $z_i=|w_i/w_3|$,
+$z_1\le m_1/\sqrt{m_3 B}<.000067$ and
+$|z_2-k|=k|\sqrt{A/B}-1|<.00046$. With $b_\alpha=|v_\alpha/w_3|$,
+$k\ge(D/H)^{1/4}$ and $v=wU^\dagger$, we obtain
+\begin{align*}
+ b_e&\ge G-.000527>.068393,\\
+ b_\mu&\le(\sqrt{1-p}+k\sqrt{qp})\sqrt r
+          +k\sqrt{(1-q)(1-r)}+.000527\\
+ &\le1.026\sqrt r+.354\sqrt{1-r}+.000527<.980 .
+\end{align*}
+The last function increases throughout the box.
+But $\sum b_\alpha^2=1+z_1^2+z_2^2<1.177$, so the charged
+cofactor requires $b_e\le .069\sqrt{.94(.980)^2+.06(1.177)}
+<.068103$. This proves the claim.
+
+\paragraph{Inverted ordering.}
+For a separate test take the envelope of the individual $3\sigma$
+ranges in the two inverted-ordering fits of NuFIT 6.1~\cite{nufit}.
+We enlarge it to $q\le.330$, $.437\le r\le.590$, $p\le.0245$,
+$0<D\le.000079$ and $.002420\le m_2^2-m_3^2\le .002570$ in $\mathrm{eV}^2$.
+This box has no assigned joint confidence level. Assume
+$\epsilon=y_e/y_\mu<.0048$ and $\beta=y_\mu/y_\tau<.060$.
+The next bounds use only the lepton texture. Ref.~\cite{fz},
+p.~9 of the preprint, reports difficulty with inverted ordering
+in a preliminary scan including the $\so$ relations.
+
+Since $m_1^2\ge .002341\,\mathrm{eV}^2$ and $m_2/m_1<1.018$,
+Eq.~\eqref{eq:rows} gives $|x_1|^2\le m_2/(m_1+m_2)<.711^2$.
+Put $h=|a_\mu|$. Then
+$\beta(h^2-\epsilon)\le|a_\tau|^2\le\beta(h^2+\epsilon)$.
+If $h\le.14$, we would have $1-|a_e|^2<.0211$ and hence
+$|x_1|>.808\sqrt{.9789}-.590\sqrt{.0211}>.711$ since
+$|U_{e1}|>.808$. Thus $h>.14$ and
+\[
+ R_v=\frac{1-|v_\tau|^2}{|v_\tau|^2}
+ \le\frac{\beta(h^2+\epsilon^2)}{h^2-\epsilon}<.080 .
+\]
+With $|U_{\tau3}|>.632$ this gives
+$|w_3|>.962(.632)-.273(.775)>.396$.
+Orthogonality implies $|x_3|^2+|w_3|^2\le1$,
+excluding $M_{12}=0$ since that would require $|x_3|=1$.
+It follows that $m_3>0$ and
+\[
+ \frac{|w_3|}{\sqrt{1-|w_3|^2}}
+ \le\frac{m_3}{m_1}\frac{|x_3|}{\sqrt{1-|x_3|^2}} .
+\]
+In particular $|w_3|\le |x_3|$. If $h\le.24$ then
+$|x_3|\le.157+.769(.24)+.751\sqrt{.060(.24^2+.0048)}<.389$.
+Substituting $h>.24$ gives $R_v<.0655$ and
+$|w_3|>.968(.632)-.249(.775)>.418$. By orthogonality again,
+\[
+ \frac{m_3}{m_1}\ge\frac{|w_3|^2}{1-|w_3|^2}>.211 .
+\]
+Hence $m_3>10$ meV and $\sum m_i>109$ meV.
+Finally $|\det Y_e|=|(Y_e)_{12}|^2|(Y_e)_{33}|$ and
+$|(Y_e)_{12}|^2=\|aL\|^2\ge y_\tau^2|a_\tau|^2$ imply
+$|(Y_e)_{33}|/y_\tau\le\epsilon\beta/(h^2-\epsilon)<.00546$.
+The signs of $\ell_\mu,\ell_\tau$ must be opposite, since equal
+signs would imply $h^2\le\epsilon$.
+
+\paragraph{What the quark data add.}
+Now impose the original charged spectra and $\chi_q^2<10$ of
+Appendix~\ref{app:quark}, the $\so$ relations~\eqref{rel} and the
+inverted-ordering box above. This is a hypothetical extension to
+inverted ordering. The released search used normal ordering.
+Take positive overall quark signs as in Section~2. Reuse $s,d$,
+$P_{ij}$ and $\rho$ of Appendix~\ref{app:quark}, with
+$\omega=d/(s+d)$ and $s_{ij},c_{ij}$ denoting quark sines and cosines.
+The cancellation in $a_1$ follows from the identity
+\begin{align*}
+ \frac{P_{ts}}s-\frac{P_{td}}d
+ =\left(\frac1s+\frac1d\right)\big[
+ s_{23}^2(\omega-s_{12}^2)
+ +c_{23}^2s_{13}^2(s_{12}^2+\omega-1)
+ +2s_{12}c_{12}s_{23}c_{23}s_{13}\cos\delta_q\big].
+\end{align*}
+The last two terms have opposite signs since
+$59^\circ<\delta_q<80^\circ$. The absolute difference is below
+$916[.00261(.0017)+\max(.000023,2(.228)(.051)(.0047)(.52))]<.057$.
+This tightens the trace bound to $.923<a_1<1.074$.
+Since $|\rho-a_1|\le |a_2|/\rho+k/\rho^2<.023$,
+we obtain $.90<\rho<1.10$.
+
+Use $U,D,V$ for the three real parts as in Section~2 and put
+$t_u=\tr U/y_t$, $t_d=\tr D/y_b$, $R=\rho t_d/t_u$,
+$z=V_{33}/D_{33}$ and $h'=(r_2-1)/4$. Then
+$.996<t_u<1.004$, $.979<t_d<1.021$,
+$|\tr V|/y_b>1.60$ and $|R-1|<.128$.
+Since $D_{33}>.15625 y_b$, the lepton bound gives $|z|<.060$.
+The relations $4r_1 F=D-V$ and $r_1 U=D+h'(D-V)$ imply,
+on comparing the trace and the 33 entry,
+\[
+ h'\left(1-z-R+\frac{\rho\,\tr V}{t_u y_b}\right)=R-1,\qquad
+ |h'|<\frac{.128}{.90(1.60)/1.004-.060-.128}<.103 .
+\]
+This includes $r_2=1$. With $U_{33}>.0856$,
+\[
+ |F_{33}|=\frac{U_{33}|1-z|}{4|1+h'(1-z)|}>.018,\qquad
+ \left|\frac{(Y_\nu)_{33}}{F_{33}}\right|
+ =\left|\frac{4z}{1-z}-12h'\right|<1.5 .
+\]
+For invertible $F$ the zeros give $(F^{-1})_{22}=(F^{-1})_{23}=0$
+and $(F^{-1})_{33}=1/F_{33}$. Since $(Y_\nu)_{31}=0$, the 33
+entry of $M$ yields, for nonnegative $m_L,m_R$,
+\begin{equation}
+ m_2=\|M\|_2\ge |M_{33}|
+ = |F_{33}|\left|m_L-m_R\left(\frac{(Y_\nu)_{33}}{F_{33}}\right)^2\right|
+ \ge .018\max(0,m_L-2.25m_R).
+ \label{eq:iocut}
+\end{equation}
+In the program ranges, $m_L\ge12\ee$ and $m_R\le1.7\ee$ imply $m_2>.147\ee$, $m_1>.146\ee$ and $m_3>.137\ee$.
+Thus $\sum m_i>.430\ee$. The small charged-lepton entry in inverted
+ordering prevents the type-I term from cancelling the type-II term in
+$M_{33}$ over these ranges. The bound on $|z|$ need not hold in normal ordering.
+
+For comparison, Eq.~(27) of Ref.~\cite{desi} gives
+$\sum m_i<.133\ee$ at 95\% for inverted ordering with
+DESI DR2 BAO, CMB and NuFIT 6.0 in $\Lambda$CDM with variable neutrino mass sum.
+This comparison assumes that the masses in the fixed-scale fit
+are identified with the observed masses. We do not combine likelihoods.
+With this upper limit one needs $m_2<.056\ee$, since even
+$.056+\sqrt{.056^2-.000079}+\sqrt{.056^2-.002570}>.133$.
+Equation~\eqref{eq:iocut} then requires
+$m_L<2.25m_R+3.12\ee$ (Fig.~\ref{fig:io}). A region of the
+wider Table~I ranges remains open.
+
+\begin{figure}[htbp]\centering
+\begingroup\small
+\setlength{\unitlength}{1bp}
+\definecolor{limitink}{rgb}{.06,.32,.49}
+\definecolor{boxink}{rgb}{.51,.25,.04}
+\begin{picture}(342,192)(-36,-26)
+\linethickness{.25bp}\color[gray]{.89}
+\multiput(0,40)(0,40){4}{\rule{270bp}{.25bp}}
+\multiput(45,0)(45,0){6}{\rule{.25bp}{160bp}}
+\color{black}\linethickness{.6bp}
+\put(0,0){\rule{270bp}{.6bp}}\put(0,0){\rule{.6bp}{160bp}}
+\put(-3,0){\makebox(0,0)[r]{0}}
+\put(-3,40){\makebox(0,0)[r]{10}}
+\put(-3,80){\makebox(0,0)[r]{20}}
+\put(-3,120){\makebox(0,0)[r]{30}}
+\put(-3,160){\makebox(0,0)[r]{40}}
+\put(-23,80){\makebox(0,0){\rotatebox{90}{$m_L$ (eV)}}}
+\put(0,-8){\makebox(0,0){0}}
+\put(45,-8){\makebox(0,0){1}}
+\put(90,-8){\makebox(0,0){2}}
+\put(135,-8){\makebox(0,0){3}}
+\put(180,-8){\makebox(0,0){4}}
+\put(225,-8){\makebox(0,0){5}}
+\put(270,-8){\makebox(0,0){6}}
+\put(135,-21){\makebox(0,0){$m_R$ (eV)}}
+\put(18,48){\color[rgb]{.98,.91,.80}\rule{58.5bp}{92bp}}
+\color{boxink}\linethickness{.8bp}
+\put(18,48){\framebox(58.5,92){\shortstack{Program\\ranges}}}
+\color{limitink}\linethickness{1.3bp}
+\put(0,12.48){\rotatebox{11.30993247}{\rule[-.65bp]{275.347bp}{1.3bp}}}
+\put(140,50){\rotatebox{11.31}{\makebox(0,0)[l]{\colorbox{white}{$m_L=2.25m_R+3.12\ee$}}}}
+\put(182,20){\makebox(0,0){\colorbox{white}{Open by this test}}}
+\color{black}
+\put(176,105){\makebox(0,0){\colorbox{white}{\shortstack{Incompatible with\\$\sum m_i<.133\ee$}}}}
+\end{picture}
+\endgroup
+\caption{Necessary condition for inverted ordering with the original
+charged inputs. The shaded rectangle spans $0.4$--$1.7$ eV in
+$m_R$ and $12$--$35$ eV in $m_L$. The line follows from the mass
+bound and the indicated cosmological assumption. The displayed
+axes show a subset of the wider ranges. Points below the line
+still have to satisfy the remaining constraints.}
+\label{fig:io}
+\end{figure}
+
+\begingroup\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{zhou} Y.-L. Zhou,
+\href{https://doi.org/10.1103/PhysRevD.86.093011}{Phys. Rev. D \textbf{86}, 093011 (2012)},
+\href{https://arxiv.org/abs/1205.2303v2}{arXiv:1205.2303v2}.
+\bibitem{cjj} Z.-Q. Chen, W.-H. Jiang and Y.-L. Zhou, Table I and p.~055035-7 of
+\href{https://doi.org/10.1103/3j92-vkm7}{Phys. Rev. D \textbf{114}, 055035 (2026)},
+\href{https://arxiv.org/abs/2606.24571v3}{arXiv:2606.24571v3}.
+\bibitem{code} Y.-L. Zhou et al.,
+\href{https://github.com/YeLingZhou/UTZT_SO10/tree/5895de5e1a34de49df43df7e4ccbb7198ef87c29}{UTZT\_SO10, commit 5895de5e},
+\texttt{Code/so10\_scan.py} and the two tables in \texttt{Data/}.
+\bibitem{yang} M. J. S. Yang,
+\href{https://doi.org/10.1016/j.physletb.2020.135483}{Phys. Lett. B \textbf{806}, 135483 (2020)},
+\href{https://arxiv.org/abs/2002.09152v2}{arXiv:2002.09152v2}.
+\bibitem{verma} R. Verma,
+\href{https://doi.org/10.1155/2016/2094323}{Adv. High Energy Phys. \textbf{2016}, 2094323 (2016)},
+\href{https://arxiv.org/abs/1607.00958v2}{arXiv:1607.00958v2}.
+\bibitem{fmn} T. Fukuyama, K. Matsuda and H. Nishiura,
+\href{https://doi.org/10.1142/S0217751X07037354}{Int. J. Mod. Phys. A \textbf{22}, 5325 (2007)},
+Eqs.~(14), (23), (33)--(34), \href{https://arxiv.org/abs/hep-ph/0702284}{hep-ph/0702284}.
+\bibitem{dev} S. Dev, S. Kumar, S. Verma, S. Gupta and R. R. Gautam,
+\href{https://doi.org/10.1140/epjc/s10052-012-1940-2}{Eur. Phys. J. C \textbf{72}, 1940 (2012)},
+Eqs.~(17)--(23), \href{https://arxiv.org/abs/1203.1403}{arXiv:1203.1403}.
+\bibitem{moor} R. G. Moorhouse,
+\href{https://doi.org/10.1103/PhysRevD.77.053006}{Phys. Rev. D \textbf{77}, 053006 (2008)},
+discussion following Eq.~(34), \href{https://arxiv.org/abs/0711.2626}{arXiv:0711.2626}.
+\bibitem{fz} G.-X. Fang and Y.-L. Zhou,
+\href{https://doi.org/10.1088/1674-1137/ade6d7}{Chin. Phys. C \textbf{49}, 103107 (2025)}, Eqs.~(38), (42)--(44).
+Compare \href{https://arxiv.org/abs/2410.18743v2}{arXiv:2410.18743v2}, p.~11.
+\bibitem{bbs} K. S. Babu, B. Bajc and S. Saad, Tables~1 and 3 of
+\href{https://doi.org/10.1007/JHEP02(2017)136}{JHEP \textbf{02} (2017) 136},
+\href{https://arxiv.org/abs/1612.04329}{arXiv:1612.04329}.
+\bibitem{juno} JUNO Collaboration,
+\href{https://arxiv.org/abs/2609.37895}{arXiv:2609.37895}.
+\bibitem{buccella} F. Buccella, D. Falcone, C. S. Fong, E. Nardi and G. Ricciardi,
+\href{https://doi.org/10.1103/PhysRevD.86.035012}{Phys. Rev. D \textbf{86}, 035012 (2012)},
+Fig.~1 and Table~II, \href{https://arxiv.org/abs/1203.0829v2}{arXiv:1203.0829v2}.
+\bibitem{girardi} I. Girardi, S. T. Petcov and A. V. Titov,
+\href{https://doi.org/10.1016/j.nuclphysb.2015.03.026}{Nucl. Phys. B \textbf{894}, 733 (2015)},
+\href{https://arxiv.org/abs/1410.8056v5}{arXiv:1410.8056v5}.
+\bibitem{cposc} P. Chen, G.-J. Ding, F. Gonzalez-Canales and J. W. F. Valle,
+\href{https://doi.org/10.1016/j.physletb.2015.12.069}{Phys. Lett. B \textbf{753}, 644 (2016)},
+Sec.~IV B of \href{https://arxiv.org/abs/1512.01551v2}{arXiv:1512.01551v2}.
+\bibitem{nufit} I. Esteban et al.,
+\href{https://doi.org/10.1007/JHEP12(2024)216}{JHEP \textbf{12} (2024) 216},
+\href{https://arxiv.org/abs/2410.05380}{arXiv:2410.05380},
+\href{https://arxiv.org/abs/2601.09791}{arXiv:2601.09791} and
+\href{https://www.nu-fit.org/node/309}{NuFIT 6.1}, parameter tables and normal-ordering profiles.
+\bibitem{gkz} J. Gluza, B. Karmakar and S. Zięba,
+Sec.~II, \href{https://arxiv.org/abs/2610.27270v1}{arXiv:2610.27270v1}.
+\bibitem{branco} G. C. Branco, D. Emmanuel-Costa and R. Gonz\'alez Felipe,
+\href{https://doi.org/10.1016/S0370-2693(00)00193-3}{Phys. Lett. B \textbf{477}, 147 (2000)},
+Eq.~(19), \href{https://arxiv.org/abs/hep-ph/9911418}{hep-ph/9911418}.
+\bibitem{costa} D. Emmanuel-Costa and C. Sim\~oes,
+\href{https://doi.org/10.1103/PhysRevD.79.073006}{Phys. Rev. D \textbf{79}, 073006 (2009)},
+\href{https://arxiv.org/abs/0903.0564}{arXiv:0903.0564}.
+\bibitem{djokovic} D. Ž. Đoković,
+\href{https://files.ele-math.com/articles/oam-01-07.pdf}{Oper. Matrices \textbf{1}, 113 (2007)}.
+\bibitem{fx} H. Fritzsch and Z.-z. Xing,
+\href{https://doi.org/10.1016/S0370-2693(03)00048-0}{Phys. Lett. B \textbf{555}, 63 (2003)},
+\href{https://arxiv.org/abs/hep-ph/0212195}{hep-ph/0212195}.
+\bibitem{xz} Z.-z. Xing and H. Zhang,
+\href{https://doi.org/10.1088/0954-3899/30/2/011}{J. Phys. G \textbf{30}, 129 (2004)},
+\href{https://arxiv.org/abs/hep-ph/0309112}{hep-ph/0309112}.
+\bibitem{xzhao} Z.-z. Xing and Z.-h. Zhao,
+\href{https://doi.org/10.1016/j.nuclphysb.2015.05.027}{Nucl. Phys. B \textbf{897}, 302 (2015)},
+\href{https://arxiv.org/abs/1501.06346}{arXiv:1501.06346}.
+\bibitem{giraldo} Y. Giraldo,
+\href{https://doi.org/10.1103/PhysRevD.86.093021}{Phys. Rev. D \textbf{86}, 093021 (2012)},
+Eqs.~(3.33)--(3.37), \href{https://arxiv.org/abs/1110.5986v3}{arXiv:1110.5986v3}.
+\bibitem{jarlskog} C. Jarlskog,
+\href{https://doi.org/10.1103/PhysRevLett.55.1039}{Phys. Rev. Lett. \textbf{55}, 1039 (1985)}.
+For functions of mass matrices, see Eq.~(9) of
+\href{https://arxiv.org/abs/1102.2823}{arXiv:1102.2823}.
+\bibitem{leptonwb} G. C. Branco, D. Emmanuel-Costa, R. Gonz\'alez Felipe and H. Ser\^odio,
+\href{https://doi.org/10.1016/j.physletb.2008.10.059}{Phys. Lett. B \textbf{670}, 340 (2009)},
+Sec.~4, \href{https://arxiv.org/abs/0711.1613v2}{arXiv:0711.1613v2}.
+\bibitem{devparallel} S. Dev, S. Kumar, S. Verma and S. Gupta,
+Fig.~2 and p.~7, \href{https://arxiv.org/abs/0810.3083v2}{arXiv:0810.3083v2}.
+\bibitem{cebola} L. M. Cebola, D. Emmanuel-Costa and R. Gonz\'alez Felipe,
+\href{https://doi.org/10.1103/PhysRevD.92.025005}{Phys. Rev. D \textbf{92}, 025005 (2015)},
+Sec.~V A, \href{https://arxiv.org/abs/1504.06594}{arXiv:1504.06594}.
+\bibitem{smdr} S. P. Martin and D. G. Robertson,
+\href{https://doi.org/10.1103/PhysRevD.100.073004}{Phys. Rev. D \textbf{100}, 073004 (2019)},
+\href{https://arxiv.org/abs/1907.02500v5}{arXiv:1907.02500v5},
+\href{https://www.niu.edu/spmartin/SMDR/}{SMDR 1.3} and
+\href{https://pdg.lbl.gov/2026/}{Particle Data Group, 2026}.
+\bibitem{utfit} UTfit Collaboration,
+\href{https://utfit.docs.cern.ch/Fit_Results/Summer26/Standard_Model_Fit/index.html}{Standard Model fit, summer 2026},
+full-fit column.
+\bibitem{lx} M. Luo and Y. Xiao,
+\href{https://doi.org/10.1103/PhysRevLett.90.011601}{Phys. Rev. Lett. \textbf{90}, 011601 (2003)},
+Eqs.~(6)--(8), \href{https://arxiv.org/abs/hep-ph/0207271v2}{hep-ph/0207271v2}.
+\bibitem{ahs} S. Antusch, K. Hinze and S. Saad,
+Table~2, \href{https://arxiv.org/abs/2510.01312v2}{arXiv:2510.01312v2}.
+\bibitem{hz} G.-y. Huang and S. Zhou,
+\href{https://doi.org/10.1103/PhysRevD.103.016010}{Phys. Rev. D \textbf{103}, 016010 (2021)},
+Tables~2, 3, 5 and 6, \href{https://arxiv.org/abs/2009.04851v2}{arXiv:2009.04851v2}.
+\bibitem{desi} W. Elbers et al.,
+Eq.~(27) and Fig.~6, \href{https://arxiv.org/abs/2503.14744v3}{arXiv:2503.14744v3}.
+\end{thebibliography}
+\endgroup
+\end{document}

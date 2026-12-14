@@ -1,0 +1,712 @@
+{
+ "programa": "control_independiente_A_B_mpmath.py",
+ "dps": [
+  120,
+  160
+ ],
+ "terminado": true,
+ "testigos": "data/testigos.json",
+ "casos": {
+  "A": {
+   "signos": {
+    "eta_u": 1,
+    "eta_d": 1,
+    "zeta_d": 1,
+    "eta_e": -1,
+    "zeta_e": 1,
+    "signo_ce": -1,
+    "sign_testigos": [
+     1,
+     1,
+     1,
+     -1,
+     1
+    ]
+   },
+   "ramas": [
+    {
+     "zeta_e": 1,
+     "b": "-1.38804565261",
+     "ce": "-2.49678503374",
+     "admisible": true,
+     "chi_programa": "0.729701535923",
+     "delta_grados": "89.9999908854"
+    },
+    {
+     "zeta_e": 1,
+     "b": "-1.38804565261",
+     "ce": "2.49678503374",
+     "admisible": true,
+     "chi_programa": "572.603554283",
+     "delta_grados": "64.9677321752"
+    },
+    {
+     "zeta_e": 1,
+     "b": "1.42679576285",
+     "ce": "-3.44095218709",
+     "admisible": true,
+     "chi_programa": "7.09393929755e+17",
+     "delta_grados": "7.94758887865"
+    },
+    {
+     "zeta_e": 1,
+     "b": "1.42679576285",
+     "ce": "3.44095218709",
+     "admisible": true,
+     "chi_programa": "7.09393929755e+17",
+     "delta_grados": "352.04491995"
+    },
+    {
+     "zeta_e": 1,
+     "b": "48.9227410592",
+     "ce": "-1.88623930652",
+     "admisible": true,
+     "chi_programa": "145852875376.0",
+     "delta_grados": "1.97786845809"
+    },
+    {
+     "zeta_e": 1,
+     "b": "48.9227410592",
+     "ce": "1.88623930652",
+     "admisible": true,
+     "chi_programa": "145852879325.0",
+     "delta_grados": "357.476803544"
+    },
+    {
+     "zeta_e": -1,
+     "b": "-48.9227410592",
+     "ce": "-1.88623930652",
+     "admisible": true,
+     "chi_programa": "1.39590799592e+12",
+     "delta_grados": "0.150602682816"
+    },
+    {
+     "zeta_e": -1,
+     "b": "-48.9227410592",
+     "ce": "1.88623930652",
+     "admisible": true,
+     "chi_programa": "1.39590799691e+12",
+     "delta_grados": "359.752561775"
+    },
+    {
+     "zeta_e": -1,
+     "b": "-1.42679576285",
+     "ce": "-3.44095218709",
+     "admisible": true,
+     "chi_programa": "7.41176272975e+15",
+     "delta_grados": "351.502880269"
+    },
+    {
+     "zeta_e": -1,
+     "b": "-1.42679576285",
+     "ce": "3.44095218709",
+     "admisible": true,
+     "chi_programa": "7.41176272975e+15",
+     "delta_grados": "8.50176602199"
+    },
+    {
+     "zeta_e": -1,
+     "b": "1.38804565261",
+     "ce": "-2.49678503374",
+     "admisible": true,
+     "chi_programa": "3.40366003379e+14",
+     "delta_grados": "3.10907091179"
+    },
+    {
+     "zeta_e": -1,
+     "b": "1.38804565261",
+     "ce": "2.49678503374",
+     "admisible": true,
+     "chi_programa": "3.40366003379e+14",
+     "delta_grados": "356.711937445"
+    }
+   ],
+   "elegida_es_la_de_menor_chi_programa": true,
+   "inicial": {
+    "delta_grados": "89.999990885365915176",
+    "X": "1.09433281318e-8",
+    "J": "0.0336262467110503",
+    "chi": {
+     "articulo": "0.716380049805124",
+     "estrecho": "0.758624478017265",
+     "programa": "0.729701535922821"
+    },
+    "controles": {
+     "reconstruye_Yd": "4.0e-122",
+     "reconstruye_Yu_con_r3": "1.68e-122",
+     "autovalores_con_signo_Ye": "2.48e-120",
+     "masas_quarks": "6.1e-116",
+     "circulo_lep": "-3.38e-118",
+     "circulo_quark": "7.72e-113",
+     "unitariedad": "2.16e-117"
+    },
+    "huecos": {
+     "cargados": "0.00346012",
+     "neutrinos": "0.029353"
+    }
+   },
+   "cotejo_intervalos_txt": {
+    "b": {
+     "calculado": "-1.38804565261153932",
+     "publicado": "-1.3880456526115",
+     "desviacion": "2.83e-14",
+     "pasa": true
+    },
+    "ce": {
+     "calculado": "-2.49678503374038613",
+     "publicado": "-2.4967850337404",
+     "desviacion": "5.56e-15",
+     "pasa": true
+    },
+    "r1": {
+     "calculado": "0.0167834260298970268",
+     "publicado": "0.016783426029897",
+     "desviacion": "1.6e-15",
+     "pasa": true
+    },
+    "r2": {
+     "calculado": "-0.675009854030908456",
+     "publicado": "-0.67500985403091",
+     "desviacion": "2.29e-15",
+     "pasa": true
+    },
+    "r3": {
+     "calculado": "0.901071905241601167",
+     "publicado": "0.90107190524160",
+     "desviacion": "1.29e-15",
+     "pasa": true
+    },
+    "J": {
+     "calculado": "0.0336262467110502931",
+     "publicado": "0.033626246711050",
+     "desviacion": "8.72e-15",
+     "pasa": true
+    },
+    "chi_articulo": {
+     "calculado": "0.716380049805124168",
+     "publicado": "0.71638004980512",
+     "desviacion": "5.82e-15",
+     "pasa": true
+    },
+    "chi_estrecho": {
+     "calculado": "0.758624478017264725",
+     "publicado": "0.75862447801726",
+     "desviacion": "6.23e-15",
+     "pasa": true
+    },
+    "chi_programa": {
+     "calculado": "0.729701535922820769",
+     "publicado": "0.72970153592282",
+     "desviacion": "1.05e-15",
+     "pasa": true
+    },
+    "d21": {
+     "calculado": "0.0000739385371197627701",
+     "publicado": "7.3938537119763e-5",
+     "desviacion": "3.11e-15",
+     "pasa": true
+    },
+    "d31": {
+     "calculado": "0.00250722655815440185",
+     "publicado": "0.0025072265581544",
+     "desviacion": "7.36e-16",
+     "pasa": true
+    },
+    "s12": {
+     "calculado": "0.30530305871748568",
+     "publicado": "0.30530305871749",
+     "desviacion": "1.41e-14",
+     "pasa": true
+    },
+    "s23": {
+     "calculado": "0.475072478336014714",
+     "publicado": "0.47507247833601",
+     "desviacion": "9.92e-15",
+     "pasa": true
+    },
+    "s13": {
+     "calculado": "0.0223676255229282364",
+     "publicado": "0.022367625522928",
+     "desviacion": "1.06e-14",
+     "pasa": true
+    },
+    "q12_grados": {
+     "calculado": "13.0251179781152146",
+     "publicado": "13.025117978115",
+     "desviacion": "1.65e-14",
+     "pasa": true
+    },
+    "q23_grados": {
+     "calculado": "2.78156303010065371",
+     "publicado": "2.7815630301007",
+     "desviacion": "1.66e-14",
+     "pasa": true
+    },
+    "q13_grados": {
+     "calculado": "0.24219241113989327",
+     "publicado": "0.24219241113989",
+     "desviacion": "1.35e-14",
+     "pasa": true
+    },
+    "dq_grados": {
+     "calculado": "67.0747557285475775",
+     "publicado": "67.074755728548",
+     "desviacion": "6.3e-15",
+     "pasa": true
+    },
+    "delta_grados": {
+     "calculado": "89.9999908853659152",
+     "publicado": "89.999990885366",
+     "desviacion": "8.48e-14",
+     "pasa": true
+    }
+   },
+   "corchetes": [
+    {
+     "origen": "maximal.txt",
+     "extremos": [
+      "14.3270527774568673421031442823095931144282019127412338747",
+      "14.3270527774568673421031442823095931144282019127423818184"
+     ],
+     "signos_esperados": [
+      -1,
+      1
+     ],
+     "X": [
+      "-2.5018679e-49",
+      "1.9464243e-49"
+     ],
+     "J": [
+      "0.0336262482667",
+      "0.0336262482667"
+     ],
+     "chi_estrecho": [
+      "0.758626323840163",
+      "0.758626323840163"
+     ],
+     "hueco_min": "0.00346012",
+     "estabilidad_X_120_160": "1.55e-119",
+     "signos_X": [
+      -1,
+      1
+     ],
+     "pasa": true
+    },
+    {
+     "origen": "TeX",
+     "extremos": [
+      "14.327052777456867342103144",
+      "14.327052777456867342103145"
+     ],
+     "signos_esperados": [
+      -1,
+      1
+     ],
+     "X": [
+      "-1.0939522e-25",
+      "2.7810568e-25"
+     ],
+     "J": [
+      "0.0336262482667",
+      "0.0336262482667"
+     ],
+     "chi_estrecho": [
+      "0.758626323840163",
+      "0.758626323840163"
+     ],
+     "hueco_min": "0.00346012",
+     "estabilidad_X_120_160": "1.4e-119",
+     "signos_X": [
+      -1,
+      1
+     ],
+     "pasa": true
+    }
+   ],
+   "paso_t": {
+    "d_d21": "2.2872263e-13",
+    "d_d31": "-6.767389e-13",
+    "cambio_max_quarks": "1.33e-112",
+    "d_b": "-3.6293539e-12",
+    "TeX": [
+     "2.2872e-13",
+     "-6.7674e-13"
+    ],
+    "pasa_5_cifras": true
+   },
+   "jacobiano": {
+    "valores_singulares_9x8": [
+     "47455.152",
+     "13721.414",
+     "536.53061",
+     "177.2232",
+     "129.28682",
+     "74.084553",
+     "46.464774",
+     "19.668051"
+    ],
+    "valores_singulares_9x7_sin_t": [
+     "47445.373",
+     "13665.382",
+     "531.92114",
+     "147.8902",
+     "74.478967",
+     "46.593587",
+     "32.306497"
+    ],
+    "cociente_min_max_9x8": "0.000414456",
+    "derivada_t_quarks_max": "4.36e-81",
+    "derivada_t_leptones": [
+     "-19.77307",
+     "37.347546",
+     "-116.9097",
+     "1568.2894",
+     "-134.56627"
+    ]
+   }
+  },
+  "B": {
+   "signos": {
+    "eta_u": -1,
+    "eta_d": 1,
+    "zeta_d": 1,
+    "eta_e": -1,
+    "zeta_e": 1,
+    "signo_ce": 1,
+    "sign_testigos": [
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ]
+   },
+   "ramas": [
+    {
+     "zeta_e": 1,
+     "b": "-1.39477851956",
+     "ce": "-6.79918770408",
+     "admisible": true,
+     "chi_programa": "36.0948623173",
+     "delta_grados": "210.81583359"
+    },
+    {
+     "zeta_e": 1,
+     "b": "-1.39477851956",
+     "ce": "6.79918770408",
+     "admisible": true,
+     "chi_programa": "4.18768906222",
+     "delta_grados": "269.999990269"
+    },
+    {
+     "zeta_e": 1,
+     "b": "1.42725992147",
+     "ce": "-8.22603705958",
+     "admisible": true,
+     "chi_programa": "5.37213694827e+17",
+     "delta_grados": "351.28292635"
+    },
+    {
+     "zeta_e": 1,
+     "b": "1.42725992147",
+     "ce": "8.22603705958",
+     "admisible": true,
+     "chi_programa": "5.37213694827e+17",
+     "delta_grados": "8.72512789775"
+    },
+    {
+     "zeta_e": 1,
+     "b": "65.1301943281",
+     "admisible": false
+    },
+    {
+     "zeta_e": -1,
+     "b": "-65.1301943281",
+     "admisible": false
+    },
+    {
+     "zeta_e": -1,
+     "b": "-1.42725992147",
+     "ce": "-8.22603705958",
+     "admisible": true,
+     "chi_programa": "7.81647578788e+15",
+     "delta_grados": "9.27504397464"
+    },
+    {
+     "zeta_e": -1,
+     "b": "-1.42725992147",
+     "ce": "8.22603705958",
+     "admisible": true,
+     "chi_programa": "7.81647578788e+15",
+     "delta_grados": "350.720016762"
+    },
+    {
+     "zeta_e": -1,
+     "b": "1.39477851956",
+     "ce": "-6.79918770408",
+     "admisible": true,
+     "chi_programa": "2.24190376795e+14",
+     "delta_grados": "357.135292106"
+    },
+    {
+     "zeta_e": -1,
+     "b": "1.39477851956",
+     "ce": "6.79918770408",
+     "admisible": true,
+     "chi_programa": "2.24190376795e+14",
+     "delta_grados": "2.99436195358"
+    }
+   ],
+   "elegida_es_la_de_menor_chi_programa": true,
+   "inicial": {
+    "delta_grados": "269.99999026927413996",
+    "X": "-1.16850313926e-8",
+    "J": "-0.033626045738885",
+    "chi": {
+     "articulo": "4.21139519185105",
+     "estrecho": "4.21220061828367",
+     "programa": "4.18768906221798"
+    },
+    "controles": {
+     "reconstruye_Yd": "9.77e-123",
+     "reconstruye_Yu_con_r3": "1.66e-122",
+     "autovalores_con_signo_Ye": "1.23e-120",
+     "masas_quarks": "5.34e-115",
+     "circulo_lep": "4.29e-118",
+     "circulo_quark": "-9.58e-113",
+     "unitariedad": "4.37e-117"
+    },
+    "huecos": {
+     "cargados": "0.00346012",
+     "neutrinos": "0.0292912"
+    }
+   },
+   "cotejo_intervalos_txt": {
+    "b": {
+     "calculado": "-1.39477851956209081",
+     "publicado": "-1.3947785195621",
+     "desviacion": "6.59e-15",
+     "pasa": true
+    },
+    "ce": {
+     "calculado": "6.79918770408247422",
+     "publicado": "6.7991877040825",
+     "desviacion": "3.79e-15",
+     "pasa": true
+    },
+    "r1": {
+     "calculado": "0.0168818636670335279",
+     "publicado": "0.016881863667034",
+     "desviacion": "2.8e-14",
+     "pasa": true
+    },
+    "r2": {
+     "calculado": "-0.670300600796870342",
+     "publicado": "-0.67030060079687",
+     "desviacion": "5.1e-16",
+     "pasa": true
+    },
+    "r3": {
+     "calculado": "2.31305726440808842",
+     "publicado": "2.3130572644081",
+     "desviacion": "5.01e-15",
+     "pasa": true
+    },
+    "J": {
+     "calculado": "-0.0336260457388849579",
+     "publicado": "-0.033626045738885",
+     "desviacion": "1.25e-15",
+     "pasa": true
+    },
+    "chi_articulo": {
+     "calculado": "4.21139519185105238",
+     "publicado": "4.2113951918511",
+     "desviacion": "1.13e-14",
+     "pasa": true
+    },
+    "chi_estrecho": {
+     "calculado": "4.21220061828367294",
+     "publicado": "4.2122006182837",
+     "desviacion": "6.43e-15",
+     "pasa": true
+    },
+    "chi_programa": {
+     "calculado": "4.18768906221798232",
+     "publicado": "4.1876890622180",
+     "desviacion": "4.22e-15",
+     "pasa": true
+    },
+    "d21": {
+     "calculado": "0.0000738266822787685868",
+     "publicado": "7.3826682278769e-5",
+     "desviacion": "5.6e-15",
+     "pasa": true
+    },
+    "d31": {
+     "calculado": "0.00251087845174167333",
+     "publicado": "0.0025108784517417",
+     "desviacion": "1.06e-14",
+     "pasa": true
+    },
+    "s12": {
+     "calculado": "0.302366083571599508",
+     "publicado": "0.30236608357160",
+     "desviacion": "1.63e-15",
+     "pasa": true
+    },
+    "s23": {
+     "calculado": "0.466785349756433907",
+     "publicado": "0.46678534975643",
+     "desviacion": "8.37e-15",
+     "pasa": true
+    },
+    "s13": {
+     "calculado": "0.0225410744848902648",
+     "publicado": "0.022541074484890",
+     "desviacion": "1.17e-14",
+     "pasa": true
+    },
+    "q12_grados": {
+     "calculado": "13.0360689465571733",
+     "publicado": "13.036068946557",
+     "desviacion": "1.33e-14",
+     "pasa": true
+    },
+    "q23_grados": {
+     "calculado": "2.78054422768156493",
+     "publicado": "2.7805442276816",
+     "desviacion": "1.26e-14",
+     "pasa": true
+    },
+    "q13_grados": {
+     "calculado": "0.240718028156075393",
+     "publicado": "0.24071802815608",
+     "desviacion": "1.91e-14",
+     "pasa": true
+    },
+    "dq_grados": {
+     "calculado": "75.3725877535569795",
+     "publicado": "75.372587753557",
+     "desviacion": "2.72e-16",
+     "pasa": true
+    },
+    "delta_grados": {
+     "calculado": "269.99999026927414",
+     "publicado": "269.99999026927",
+     "desviacion": "4.14e-12",
+     "pasa": true
+    }
+   },
+   "corchetes": [
+    {
+     "origen": "maximal.txt",
+     "extremos": [
+      "14.0153391049541359379019491910353841757795373478518085012",
+      "14.0153391049541359379019491910353841757795373478529564449"
+     ],
+     "signos_esperados": [
+      1,
+      -1
+     ],
+     "X": [
+      "1.7913911e-50",
+      "-2.9989658e-49"
+     ],
+     "J": [
+      "-0.0336260436848",
+      "-0.0336260436848"
+     ],
+     "chi_estrecho": [
+      "4.21220259501692",
+      "4.21220259501692"
+     ],
+     "hueco_min": "0.00346012",
+     "estabilidad_X_120_160": "2.26e-119",
+     "signos_X": [
+      1,
+      -1
+     ],
+     "pasa": true
+    },
+    {
+     "origen": "TeX",
+     "extremos": [
+      "14.015339104954135937901949",
+      "14.015339104954135937901950"
+     ],
+     "signos_esperados": [
+      1,
+      -1
+     ],
+     "X": [
+      "5.2888525e-26",
+      "-2.2396346e-25"
+     ],
+     "J": [
+      "-0.0336260436848",
+      "-0.0336260436848"
+     ],
+     "chi_estrecho": [
+      "4.21220259501692",
+      "4.21220259501692"
+     ],
+     "hueco_min": "0.00346012",
+     "estabilidad_X_120_160": "2.3e-119",
+     "signos_X": [
+      1,
+      -1
+     ],
+     "pasa": true
+    }
+   ],
+   "paso_t": {
+    "d_d21": "-2.4060752e-14",
+    "d_d31": "3.5269928e-14",
+    "cambio_max_quarks": "7.21e-114",
+    "d_b": "3.9667559e-13"
+   },
+   "jacobiano": {
+    "valores_singulares_9x8": [
+     "36367.572",
+     "15770.677",
+     "1452.4204",
+     "233.44405",
+     "131.73611",
+     "87.933147",
+     "45.723547",
+     "11.630594"
+    ],
+    "valores_singulares_9x7_sin_t": [
+     "36367.04",
+     "15766.574",
+     "1449.8895",
+     "233.44401",
+     "95.127561",
+     "84.164689",
+     "11.839906"
+    ],
+    "cociente_min_max_9x8": "0.000319807",
+    "derivada_t_quarks_max": "1.97e-82",
+    "derivada_t_leptones": [
+     "-76.973357",
+     "13.019787",
+     "53.406513",
+     "-421.03038",
+     "17.898095"
+    ]
+   }
+  }
+ },
+ "resumen": {
+  "cotejo_intervalos_txt": {
+   "A": true,
+   "B": true
+  },
+  "corchetes": {
+   "A": true,
+   "B": true
+  },
+  "paso_t_A": true
+ },
+ "segundos": 6.5
+}

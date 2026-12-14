@@ -1,0 +1,1165 @@
+{
+ "programa": "control_testigos_mpmath.py",
+ "dps": 120,
+ "terminado": true,
+ "resultados": "data/profile.jsonl",
+ "testigos": [
+  {
+   "id": "1-8-5",
+   "tipo": "fase",
+   "blanco": 40.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.67692647786212",
+    "chi_lateral": "3.65592104641577",
+    "delta_grados": "40.0001062812013",
+    "mbb_meV": "0.903190807489258",
+    "m1_meV": "2.97795339339312",
+    "ce": "12.3921352010788",
+    "zeta_e": -1,
+    "b": "-1.16079880785857",
+    "J": "0.0216121930097",
+    "X": "0.0526938991545"
+   },
+   "registrado": {
+    "chi_programa": 3.6769264778628274,
+    "chi_lateral": 3.655921046416464,
+    "delta_grados": 40.00010628119705,
+    "mbb_meV": 0.9031908074892101,
+    "m1_meV": 2.9779533933931823,
+    "ce": 12.392135201078837
+   },
+   "desviaciones": {
+    "chi_programa": "1.92e-13",
+    "chi_lateral": "1.9e-13",
+    "delta_grados_abs": "4.27e-12",
+    "mbb": "5.31e-14",
+    "m1": "2.06e-14",
+    "ce": "6.71e-16",
+    "obs": "1.88e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.09e-121",
+    "reconstruye_Yu_con_r3": "3.04e-123",
+    "autovalores_con_signo_Ye": "8.28e-121",
+    "masas_quarks": "1.78e-114",
+    "circulo_lep": "1.29e-117",
+    "circulo_quark": "-7.98e-112",
+    "unitariedad": "2.67e-116"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "2-19-0",
+   "tipo": "fase",
+   "blanco": 95.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "2.66123464864487",
+    "chi_lateral": "2.59599317043471",
+    "delta_grados": "94.9997419879729",
+    "mbb_meV": "1.26516595396762",
+    "m1_meV": "3.12957206136522",
+    "ce": "-2.53262187351707",
+    "zeta_e": -1,
+    "b": "-1.38821329736459",
+    "J": "0.0334461681537",
+    "X": "-0.00598427613058"
+   },
+   "registrado": {
+    "chi_programa": 2.6612346486460123,
+    "chi_lateral": 2.5959931704358863,
+    "delta_grados": 94.9997419879774,
+    "mbb_meV": 1.2651659539675708,
+    "m1_meV": 3.12957206136509,
+    "ce": -2.532621873517068
+   },
+   "desviaciones": {
+    "chi_programa": "4.31e-13",
+    "chi_lateral": "4.53e-13",
+    "delta_grados_abs": "4.45e-12",
+    "mbb": "4.28e-14",
+    "m1": "4.24e-14",
+    "ce": "2.82e-16",
+    "obs": "5.51e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "3.22e-121",
+    "reconstruye_Yu_con_r3": "1.69e-122",
+    "autovalores_con_signo_Ye": "1.5e-120",
+    "masas_quarks": "2.07e-114",
+    "circulo_lep": "-4.43e-118",
+    "circulo_quark": "3.01e-112",
+    "unitariedad": "2.02e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-25-3",
+   "tipo": "fase",
+   "blanco": 125.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "2.29600672357083",
+    "chi_lateral": "2.54776518652079",
+    "delta_grados": "125.000170958703",
+    "mbb_meV": "1.2247979114032",
+    "m1_meV": "2.37387228248805",
+    "ce": "11.3970734644518",
+    "zeta_e": -1,
+    "b": "-1.10156268603774",
+    "J": "0.027572172294",
+    "X": "-0.0395120268764"
+   },
+   "registrado": {
+    "chi_programa": 2.296006723578177,
+    "chi_lateral": 2.5477651865295803,
+    "delta_grados": 125.00017095868421,
+    "mbb_meV": 1.2247979114031644,
+    "m1_meV": 2.373872282488985,
+    "ce": 11.397073464451871
+   },
+   "desviaciones": {
+    "chi_programa": "3.2e-12",
+    "chi_lateral": "3.45e-12",
+    "delta_grados_abs": "1.92e-11",
+    "mbb": "3.22e-14",
+    "m1": "3.93e-13",
+    "ce": "3.29e-15",
+    "obs": "1.44e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "7.78e-122",
+    "reconstruye_Yu_con_r3": "2.0e-126",
+    "autovalores_con_signo_Ye": "1.5e-120",
+    "masas_quarks": "1.77e-114",
+    "circulo_lep": "3.25e-118",
+    "circulo_quark": "-7.18e-113",
+    "unitariedad": "5.71e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-28-14",
+   "tipo": "fase",
+   "blanco": 140.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "0.0110113027782949",
+    "chi_lateral": "0.0137438897019832",
+    "delta_grados": "140.000008624497",
+    "mbb_meV": "1.19586177859343",
+    "m1_meV": "1.6679286057794",
+    "ce": "11.6005341499986",
+    "zeta_e": -1,
+    "b": "-1.10716040616826",
+    "J": "0.0216261218669",
+    "X": "-0.0527328843036"
+   },
+   "registrado": {
+    "chi_programa": 0.011011302777912676,
+    "chi_lateral": 0.013743889701495404,
+    "delta_grados": 140.00000862451012,
+    "mbb_meV": 1.1958617785935977,
+    "m1_meV": 1.6679286057787055,
+    "ce": 11.600534149998582
+   },
+   "desviaciones": {
+    "chi_programa": "3.47e-11",
+    "chi_lateral": "3.55e-11",
+    "delta_grados_abs": "1.3e-11",
+    "mbb": "1.42e-13",
+    "m1": "4.19e-13",
+    "ce": "1.07e-15",
+    "obs": "1.44e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.24e-123",
+    "reconstruye_Yu_con_r3": "6.66e-122",
+    "autovalores_con_signo_Ye": "9.56e-121",
+    "masas_quarks": "4.86e-115",
+    "circulo_lep": "2.94e-118",
+    "circulo_quark": "1.42e-114",
+    "unitariedad": "2.1e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-44-3",
+   "tipo": "fase",
+   "blanco": 220.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.25026546203728",
+    "chi_lateral": "3.28965583905599",
+    "delta_grados": "219.999943649361",
+    "mbb_meV": "1.28091037707489",
+    "m1_meV": "2.63873819954633",
+    "ce": "-28.9842621854078",
+    "zeta_e": -1,
+    "b": "-1.37330630356806",
+    "J": "-0.0216089661985",
+    "X": "-0.0526928527004"
+   },
+   "registrado": {
+    "chi_programa": 3.250265462037733,
+    "chi_lateral": 3.2896558390564445,
+    "delta_grados": 219.99994364936302,
+    "mbb_meV": 1.280910377074859,
+    "m1_meV": 2.6387381995463737,
+    "ce": -28.98426218540795
+   },
+   "desviaciones": {
+    "chi_programa": "1.4e-13",
+    "chi_lateral": "1.38e-13",
+    "delta_grados_abs": "2.39e-12",
+    "mbb": "2.2e-14",
+    "m1": "1.62e-14",
+    "ce": "3.98e-15",
+    "obs": "2.71e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.57e-121",
+    "reconstruye_Yu_con_r3": "1.33e-121",
+    "autovalores_con_signo_Ye": "1.09e-120",
+    "masas_quarks": "5.53e-115",
+    "circulo_lep": "4.77e-118",
+    "circulo_quark": "1.51e-112",
+    "unitariedad": "3.43e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-50-0",
+   "tipo": "fase",
+   "blanco": 250.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.00462119101458",
+    "chi_lateral": "2.98541902859219",
+    "delta_grados": "250.000074128935",
+    "mbb_meV": "1.24399202646154",
+    "m1_meV": "2.25837144024764",
+    "ce": "44.8769899911756",
+    "zeta_e": -1,
+    "b": "-1.39043312938766",
+    "J": "-0.0315803353005",
+    "X": "-0.0235139233897"
+   },
+   "registrado": {
+    "chi_programa": 3.004621191016474,
+    "chi_lateral": 2.985419028594054,
+    "delta_grados": 250.00007412892126,
+    "mbb_meV": 1.2439920264615325,
+    "m1_meV": 2.258371440247072,
+    "ce": 44.87698999117582
+   },
+   "desviaciones": {
+    "chi_programa": "6.3e-13",
+    "chi_lateral": "6.23e-13",
+    "delta_grados_abs": "1.34e-11",
+    "mbb": "9.27e-15",
+    "m1": "2.53e-13",
+    "ce": "4.46e-15",
+    "obs": "7.75e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "0.0",
+    "reconstruye_Yu_con_r3": "2.53e-122",
+    "autovalores_con_signo_Ye": "6.63e-121",
+    "masas_quarks": "1.92e-116",
+    "circulo_lep": "4.3e-118",
+    "circulo_quark": "-3.47e-112",
+    "unitariedad": "1.44e-116"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-53-5",
+   "tipo": "fase",
+   "blanco": 265.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.74047655247598",
+    "chi_lateral": "3.74465310600863",
+    "delta_grados": "265.000002673771",
+    "mbb_meV": "1.2763209907754",
+    "m1_meV": "2.78929219431687",
+    "ce": "6.79866701308733",
+    "zeta_e": -1,
+    "b": "-1.39420874189436",
+    "J": "-0.0334947697597",
+    "X": "-0.00599540264588"
+   },
+   "registrado": {
+    "chi_programa": 3.7404765524760513,
+    "chi_lateral": 3.7446531060087365,
+    "delta_grados": 265.0000026737732,
+    "mbb_meV": 1.2763209907753972,
+    "m1_meV": 2.789292194316881,
+    "ce": 6.7986670130873454
+   },
+   "desviaciones": {
+    "chi_programa": "1.78e-14",
+    "chi_lateral": "2.81e-14",
+    "delta_grados_abs": "1.79e-12",
+    "mbb": "4.7e-15",
+    "m1": "2.48e-15",
+    "ce": "2.29e-15",
+    "obs": "4.88e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.58e-121",
+    "reconstruye_Yu_con_r3": "1.68e-122",
+    "autovalores_con_signo_Ye": "3.31e-121",
+    "masas_quarks": "2.01e-114",
+    "circulo_lep": "-5.24e-118",
+    "circulo_quark": "1.38e-112",
+    "unitariedad": "1.4e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "2-54-0",
+   "tipo": "fase",
+   "blanco": 270.0,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "4.18483328693543",
+    "chi_lateral": "4.21424269335027",
+    "delta_grados": "269.999918750415",
+    "mbb_meV": "1.29446027284283",
+    "m1_meV": "3.09374030345126",
+    "ce": "6.79543087787526",
+    "zeta_e": -1,
+    "b": "-1.39479686891497",
+    "J": "-0.0336214990634",
+    "X": "-9.75537524084e-8"
+   },
+   "registrado": {
+    "chi_programa": 4.18483328693619,
+    "chi_lateral": 4.2142426933511805,
+    "delta_grados": 269.99991875041917,
+    "mbb_meV": 1.2944602728427927,
+    "m1_meV": 3.0937403034514523,
+    "ce": 6.7954308778752734
+   },
+   "desviaciones": {
+    "chi_programa": "1.82e-13",
+    "chi_lateral": "2.15e-13",
+    "delta_grados_abs": "3.67e-12",
+    "mbb": "2.87e-14",
+    "m1": "6.2e-14",
+    "ce": "1.57e-15",
+    "obs": "3.16e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "0.0",
+    "reconstruye_Yu_con_r3": "1.66e-122",
+    "autovalores_con_signo_Ye": "8.28e-121",
+    "masas_quarks": "3.71e-115",
+    "circulo_lep": "7.0e-118",
+    "circulo_quark": "-1.49e-112",
+    "unitariedad": "4.49e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-90-8",
+   "tipo": "fase",
+   "blanco": 90.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "0.118513012269721",
+    "chi_lateral": "0.114988183922334",
+    "delta_grados": "89.9999665826292",
+    "mbb_meV": "1.23512979254061",
+    "m1_meV": "2.28332701459386",
+    "ce": "6.67495114537656",
+    "zeta_e": -1,
+    "b": "-1.09903084776082",
+    "J": "0.0336430658424",
+    "X": "4.01454428049e-8"
+   },
+   "registrado": {
+    "chi_programa": 0.11851301227312287,
+    "chi_lateral": 0.11498818392571142,
+    "delta_grados": 89.99996658268148,
+    "mbb_meV": 1.2351297925404479,
+    "m1_meV": 2.283327014591629,
+    "ce": 6.674951145376583
+   },
+   "desviaciones": {
+    "chi_programa": "2.87e-11",
+    "chi_lateral": "2.94e-11",
+    "delta_grados_abs": "5.23e-11",
+    "mbb": "1.33e-13",
+    "m1": "9.76e-13",
+    "ce": "3.97e-15",
+    "obs": "4.17e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "3.98e-122",
+    "reconstruye_Yu_con_r3": "5.55e-125",
+    "autovalores_con_signo_Ye": "6.83e-121",
+    "masas_quarks": "8.78e-115",
+    "circulo_lep": "-5.74e-118",
+    "circulo_quark": "6.71e-113",
+    "unitariedad": "2.14e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-92-8",
+   "tipo": "fase",
+   "blanco": 100.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "2.12926758254728",
+    "chi_lateral": "2.03147543556763",
+    "delta_grados": "99.9998329495883",
+    "mbb_meV": "1.21794230562926",
+    "m1_meV": "1.82202581732196",
+    "ce": "6.69408804601941",
+    "zeta_e": -1,
+    "b": "-1.10167809512919",
+    "J": "0.0331113514336",
+    "X": "-0.0119417558085"
+   },
+   "registrado": {
+    "chi_programa": 2.1292675825375573,
+    "chi_lateral": 2.031475435557335,
+    "delta_grados": 99.99983294957154,
+    "mbb_meV": 1.217942305629163,
+    "m1_meV": 1.8220258173227926,
+    "ce": 6.694088046019376
+   },
+   "desviaciones": {
+    "chi_programa": "4.57e-12",
+    "chi_lateral": "5.07e-12",
+    "delta_grados_abs": "1.68e-11",
+    "mbb": "8.16e-14",
+    "m1": "4.58e-13",
+    "ce": "4.66e-15",
+    "obs": "1.61e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "0.0",
+    "reconstruye_Yu_con_r3": "3.51e-125",
+    "autovalores_con_signo_Ye": "5.46e-121",
+    "masas_quarks": "1.28e-114",
+    "circulo_lep": "-2.51e-118",
+    "circulo_quark": "3.86e-112",
+    "unitariedad": "5.3e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-93-8",
+   "tipo": "fase",
+   "blanco": 105.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.42537438917973",
+    "chi_lateral": "3.27839441039955",
+    "delta_grados": "104.999837324909",
+    "mbb_meV": "1.20999990152826",
+    "m1_meV": "1.60239525733328",
+    "ce": "6.70928494551667",
+    "zeta_e": -1,
+    "b": "-1.10275344736503",
+    "J": "0.0324559530997",
+    "X": "-0.017786256295"
+   },
+   "registrado": {
+    "chi_programa": 3.425374389186092,
+    "chi_lateral": 3.2783944104061087,
+    "delta_grados": 104.99983732493295,
+    "mbb_meV": 1.2099999015282028,
+    "m1_meV": 1.602395257331985,
+    "ce": 6.709284945516691
+   },
+   "desviaciones": {
+    "chi_programa": "1.86e-12",
+    "chi_lateral": "2.0e-12",
+    "delta_grados_abs": "2.44e-11",
+    "mbb": "4.87e-14",
+    "m1": "8.06e-13",
+    "ce": "3.03e-15",
+    "obs": "1.91e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "0.0",
+    "reconstruye_Yu_con_r3": "2.11e-123",
+    "autovalores_con_signo_Ye": "1.78e-120",
+    "masas_quarks": "1.84e-114",
+    "circulo_lep": "-2.4e-118",
+    "circulo_quark": "-1.24e-114",
+    "unitariedad": "1.26e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-96-3",
+   "tipo": "fase",
+   "blanco": 120.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.99471754428334",
+    "chi_lateral": "4.00831069331023",
+    "delta_grados": "120.000079974118",
+    "mbb_meV": "1.19716724959953",
+    "m1_meV": "2.49830781367563",
+    "ce": "-5.97821192411263",
+    "zeta_e": -1,
+    "b": "-1.23206331880054",
+    "J": "0.0291295321562",
+    "X": "-0.0344150545121"
+   },
+   "registrado": {
+    "chi_programa": 3.9947175442843506,
+    "chi_lateral": 4.008310693311277,
+    "delta_grados": 120.0000799741138,
+    "mbb_meV": 1.1971672495995984,
+    "m1_meV": 2.498307813675804,
+    "ce": -5.978211924112633
+   },
+   "desviaciones": {
+    "chi_programa": "2.52e-13",
+    "chi_lateral": "2.6e-13",
+    "delta_grados_abs": "4.69e-12",
+    "mbb": "5.6e-14",
+    "m1": "6.89e-14",
+    "ce": "3.7e-16",
+    "obs": "4.1e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "9.82e-123",
+    "reconstruye_Yu_con_r3": "6.66e-122",
+    "autovalores_con_signo_Ye": "4.97e-121",
+    "masas_quarks": "2.44e-114",
+    "circulo_lep": "-1.03e-118",
+    "circulo_quark": "1.12e-112",
+    "unitariedad": "2.79e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-138-9",
+   "tipo": "fase",
+   "blanco": 330.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.71949781119177",
+    "chi_lateral": "3.78821303343223",
+    "delta_grados": "330.000137104459",
+    "mbb_meV": "0.859263770956811",
+    "m1_meV": "2.91813798904461",
+    "ce": "7.70244939127254",
+    "zeta_e": -1,
+    "b": "-0.84548400892746",
+    "J": "-0.0168176559974",
+    "X": "0.0595976512126"
+   },
+   "registrado": {
+    "chi_programa": 3.7194978111917782,
+    "chi_lateral": 3.7882130334318886,
+    "delta_grados": 330.000137104462,
+    "mbb_meV": 0.8592637709568559,
+    "m1_meV": 2.918137989044508,
+    "ce": 7.70244939127254
+   },
+   "desviaciones": {
+    "chi_programa": "3.5e-15",
+    "chi_lateral": "9.14e-14",
+    "delta_grados_abs": "2.59e-12",
+    "mbb": "5.18e-14",
+    "m1": "3.59e-14",
+    "ce": "5.56e-16",
+    "obs": "5.33e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.14e-121",
+    "reconstruye_Yu_con_r3": "9.92e-125",
+    "autovalores_con_signo_Ye": "2.73e-120",
+    "masas_quarks": "9.39e-115",
+    "circulo_lep": "-1.34e-117",
+    "circulo_quark": "-9.19e-113",
+    "unitariedad": "1.24e-116"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-139-9",
+   "tipo": "fase",
+   "blanco": 335.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "2.74499085984514",
+    "chi_lateral": "2.90083210626851",
+    "delta_grados": "335.000046353745",
+    "mbb_meV": "0.871325764175203",
+    "m1_meV": "3.21832750516035",
+    "ce": "7.65812020308042",
+    "zeta_e": -1,
+    "b": "-0.853436288207169",
+    "J": "-0.0141993559524",
+    "X": "0.0623061360459"
+   },
+   "registrado": {
+    "chi_programa": 2.7449908598450565,
+    "chi_lateral": 2.9008321062683096,
+    "delta_grados": 335.00004635374245,
+    "mbb_meV": 0.8713257641751894,
+    "m1_meV": 3.2183275051602696,
+    "ce": 7.658120203080422
+   },
+   "desviaciones": {
+    "chi_programa": "3.21e-14",
+    "chi_lateral": "7.03e-14",
+    "delta_grados_abs": "2.59e-12",
+    "mbb": "1.54e-14",
+    "m1": "2.53e-14",
+    "ce": "8.4e-16",
+    "obs": "1.44e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.14e-121",
+    "reconstruye_Yu_con_r3": "9.33e-122",
+    "autovalores_con_signo_Ye": "4.92e-120",
+    "masas_quarks": "1.55e-114",
+    "circulo_lep": "3.05e-117",
+    "circulo_quark": "-6.09e-112",
+    "unitariedad": "1.8e-116"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-140-9",
+   "tipo": "fase",
+   "blanco": 340.0,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.25501296282874",
+    "chi_lateral": "3.33134054304119",
+    "delta_grados": "339.999744126471",
+    "mbb_meV": "0.881743035131107",
+    "m1_meV": "3.3946985426591",
+    "ce": "7.6381477474062",
+    "zeta_e": -1,
+    "b": "-0.858667461983376",
+    "J": "-0.0115145228857",
+    "X": "0.0647499581102"
+   },
+   "registrado": {
+    "chi_programa": 3.255012962828161,
+    "chi_lateral": 3.33134054304053,
+    "delta_grados": 339.9997441264702,
+    "mbb_meV": 0.8817430351311466,
+    "m1_meV": 3.3946985426592056,
+    "ce": 7.6381477474061965
+   },
+   "desviaciones": {
+    "chi_programa": "1.77e-13",
+    "chi_lateral": "1.99e-13",
+    "delta_grados_abs": "7.77e-13",
+    "mbb": "4.52e-14",
+    "m1": "3.19e-14",
+    "ce": "7.08e-16",
+    "obs": "2.41e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.15e-121",
+    "reconstruye_Yu_con_r3": "2.05e-124",
+    "autovalores_con_signo_Ye": "1.5e-120",
+    "masas_quarks": "3.73e-115",
+    "circulo_lep": "2.76e-117",
+    "circulo_quark": "-4.77e-113",
+    "unitariedad": "1.78e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-154-13",
+   "tipo": "mbb",
+   "blanco": 0.85,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "0.188625507594905",
+    "chi_lateral": "0.201856703121627",
+    "delta_grados": "70.1900361110613",
+    "mbb_meV": "0.850002720895135",
+    "m1_meV": "1.53285658905221",
+    "ce": "12.054151548907",
+    "zeta_e": -1,
+    "b": "-1.17605426090377",
+    "J": "0.0315665608307",
+    "X": "0.0232641545426"
+   },
+   "registrado": {
+    "chi_programa": 0.18862550759510358,
+    "chi_lateral": 0.201856703121746,
+    "delta_grados": 70.19003611105528,
+    "mbb_meV": 0.8500027208950691,
+    "m1_meV": 1.5328565890524541,
+    "ce": 12.054151548907017
+   },
+   "desviaciones": {
+    "chi_programa": "1.05e-12",
+    "chi_lateral": "5.88e-13",
+    "delta_grados_abs": "6.04e-12",
+    "mbb": "7.8e-14",
+    "m1": "1.6e-13",
+    "ce": "3.44e-15",
+    "obs": "3.7e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.09e-121",
+    "reconstruye_Yu_con_r3": "9.01e-123",
+    "autovalores_con_signo_Ye": "1.78e-120",
+    "masas_quarks": "5.38e-115",
+    "circulo_lep": "-2.17e-117",
+    "circulo_quark": "-2.04e-112",
+    "unitariedad": "1.58e-116"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-156-13",
+   "tipo": "mbb",
+   "blanco": 0.9,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "3.38745043805211",
+    "chi_lateral": "3.35625177653195",
+    "delta_grados": "42.7472531931586",
+    "mbb_meV": "0.899994691773057",
+    "m1_meV": "2.846862048761",
+    "ce": "12.3587219540488",
+    "zeta_e": -1,
+    "b": "-1.16256961929984",
+    "J": "0.0229412648011",
+    "X": "0.0507856676985"
+   },
+   "registrado": {
+    "chi_programa": 3.387450438051832,
+    "chi_lateral": 3.3562517765317055,
+    "delta_grados": 42.74725319315749,
+    "mbb_meV": 0.8999946917731145,
+    "m1_meV": 2.8468620487610568,
+    "ce": 12.3587219540488
+   },
+   "desviaciones": {
+    "chi_programa": "8.23e-14",
+    "chi_lateral": "7.24e-14",
+    "delta_grados_abs": "1.1e-12",
+    "mbb": "6.42e-14",
+    "m1": "2.03e-14",
+    "ce": "7.95e-19",
+    "obs": "9.67e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.09e-121",
+    "reconstruye_Yu_con_r3": "3.72e-124",
+    "autovalores_con_signo_Ye": "6.83e-121",
+    "masas_quarks": "1.25e-114",
+    "circulo_lep": "3.55e-118",
+    "circulo_quark": "-3.21e-112",
+    "unitariedad": "1.9e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-166-5",
+   "tipo": "mbb",
+   "blanco": 1.15,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "2.94264174295225",
+    "chi_lateral": "3.06121727045098",
+    "delta_grados": "179.735065432843",
+    "mbb_meV": "1.15000728349198",
+    "m1_meV": "1.29336188053148",
+    "ce": "-6.14624499364763",
+    "zeta_e": -1,
+    "b": "-1.19645450964664",
+    "J": "0.000153809059988",
+    "X": "-0.0680336353037"
+   },
+   "registrado": {
+    "chi_programa": 2.9426417429518943,
+    "chi_lateral": 3.0612172704505216,
+    "delta_grados": 179.73506543284208,
+    "mbb_meV": 1.1500072834918649,
+    "m1_meV": 1.2933618805314324,
+    "ce": -6.1462449936476435
+   },
+   "desviaciones": {
+    "chi_programa": "1.22e-13",
+    "chi_lateral": "1.49e-13",
+    "delta_grados_abs": "8.64e-13",
+    "mbb": "1.02e-13",
+    "m1": "3.74e-14",
+    "ce": "3.0e-15",
+    "obs": "4.84e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "7.81e-122",
+    "reconstruye_Yu_con_r3": "9.63e-125",
+    "autovalores_con_signo_Ye": "1.82e-120",
+    "masas_quarks": "4.55e-115",
+    "circulo_lep": "4.67e-119",
+    "circulo_quark": "1.06e-112",
+    "unitariedad": "7.57e-118"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-168-14",
+   "tipo": "mbb",
+   "blanco": 1.2,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "0.0709378612889799",
+    "chi_lateral": "0.0762323963368454",
+    "delta_grados": "138.578760487821",
+    "mbb_meV": "1.19999898085217",
+    "m1_meV": "1.73600917030768",
+    "ce": "11.5723258782346",
+    "zeta_e": -1,
+    "b": "-1.10669335213032",
+    "J": "0.0222928763322",
+    "X": "-0.0517011969149"
+   },
+   "registrado": {
+    "chi_programa": 0.07093786128904131,
+    "chi_lateral": 0.07623239633699128,
+    "delta_grados": 138.57876048781006,
+    "mbb_meV": 1.1999989808521847,
+    "m1_meV": 1.7360091703084197,
+    "ce": 11.572325878234603
+   },
+   "desviaciones": {
+    "chi_programa": "8.65e-13",
+    "chi_lateral": "1.91e-12",
+    "delta_grados_abs": "1.14e-11",
+    "mbb": "8.35e-15",
+    "m1": "4.29e-13",
+    "ce": "1.03e-15",
+    "obs": "1.7e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "7.89e-122",
+    "reconstruye_Yu_con_r3": "7.08e-125",
+    "autovalores_con_signo_Ye": "4.97e-121",
+    "masas_quarks": "3.86e-116",
+    "circulo_lep": "5.14e-118",
+    "circulo_quark": "1.2e-112",
+    "unitariedad": "1.1e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-173-6",
+   "tipo": "mbb",
+   "blanco": 1.325,
+   "dominio": "programa",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "1.62221501915932",
+    "chi_lateral": "1.66286199648822",
+    "delta_grados": "84.7379495577994",
+    "mbb_meV": "1.32499664094918",
+    "m1_meV": "3.85436762035901",
+    "ce": "-2.4381671448671",
+    "zeta_e": -1,
+    "b": "-1.38800634704366",
+    "J": "0.0336898210154",
+    "X": "0.00635028188387"
+   },
+   "registrado": {
+    "chi_programa": 1.62221501915657,
+    "chi_lateral": 1.6628619964855413,
+    "delta_grados": 84.7379495577896,
+    "mbb_meV": 1.324996640949331,
+    "m1_meV": 3.8543676203591746,
+    "ce": -2.438167144867098
+   },
+   "desviaciones": {
+    "chi_programa": "1.69e-12",
+    "chi_lateral": "1.61e-12",
+    "delta_grados_abs": "9.79e-12",
+    "mbb": "1.13e-13",
+    "m1": "4.37e-14",
+    "ce": "8.1e-16",
+    "obs": "1.57e-13"
+   },
+   "controles": {
+    "reconstruye_Yd": "1.57e-121",
+    "reconstruye_Yu_con_r3": "5.58e-125",
+    "autovalores_con_signo_Ye": "4.97e-121",
+    "masas_quarks": "3.23e-116",
+    "circulo_lep": "1.05e-117",
+    "circulo_quark": "-2.01e-112",
+    "unitariedad": "2.18e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 12,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  },
+  {
+   "id": "1-210-8",
+   "tipo": "mbb",
+   "blanco": 1.225,
+   "dominio": "tabla_I",
+   "pasa": true,
+   "recalculado": {
+    "chi_programa": "0.435323075181164",
+    "chi_lateral": "0.434112823820101",
+    "delta_grados": "92.2264411596649",
+    "mbb_meV": "1.22500273812105",
+    "m1_meV": "2.1603247038219",
+    "ce": "6.68480054121908",
+    "zeta_e": -1,
+    "b": "-1.09990812325076",
+    "J": "0.0334668591505",
+    "X": "-0.00266155606469"
+   },
+   "registrado": {
+    "chi_programa": 0.4353230751801504,
+    "chi_lateral": 0.4341128238192209,
+    "delta_grados": 92.2264411596817,
+    "mbb_meV": 1.2250027381209943,
+    "m1_meV": 2.160324703821368,
+    "ce": 6.684800541219067
+   },
+   "desviaciones": {
+    "chi_programa": "2.33e-12",
+    "chi_lateral": "2.03e-12",
+    "delta_grados_abs": "1.68e-11",
+    "mbb": "4.57e-14",
+    "m1": "2.44e-13",
+    "ce": "1.66e-15",
+    "obs": "9.59e-14"
+   },
+   "controles": {
+    "reconstruye_Yd": "0.0",
+    "reconstruye_Yu_con_r3": "9.43e-125",
+    "autovalores_con_signo_Ye": "1.66e-120",
+    "masas_quarks": "4.03e-115",
+    "circulo_lep": "-6.02e-118",
+    "circulo_quark": "8.46e-113",
+    "unitariedad": "3.42e-117"
+   },
+   "rama_de_menor_chi": true,
+   "ramas_admisibles": 8,
+   "dentro_tabla_I_abierta": {
+    "ru": true,
+    "rd": true,
+    "cn": true,
+    "ml": true,
+    "mr": true
+   },
+   "abs_ce_menor_100": true
+  }
+ ],
+ "todos_pasan": true,
+ "segundos": 16.14
+}
